@@ -22,14 +22,6 @@
   background: #d9dbe3;
 }
 
-.hero-portrait figcaption {
-  margin-top: 10px;
-  font-family: var(--font-mono);
-  font-size: var(--step--1);
-  color: var(--slate-on-light);
-  text-align: center;
-}
-
 .news-layout {
   display: grid;
   gap: var(--space-6);

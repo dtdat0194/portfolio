@@ -32,7 +32,7 @@ export const news = [
     when: "Summer 2026",
     title: "Robotics Engineer Internship (Perception R&D) at Bright Machines",
     body: "Completed in San Francisco, CA.",
-    logo: "images/logos/brightmachines.png",
+    logo: "images/logos/brightmachines-mark.png",
     logoAlt: "Bright Machines",
     href: "#research-bright-machines",
   },

@@ -11,7 +11,7 @@ styles/*.css               Color tokens, tabs, components, robot arm
 js/main.js                 Boots interactions
 js/tabs.js                 Hash-routed Home / Research / Publications / News
 js/lightbox.js             Figure lightbox and BibTeX copy
-js/motion/                 6-DoF arm, motes, springs
+js/motion/                 6-DoF arm, motes, springs, live BM and CATFISH scenes
 data/config.js             Name, verified links, tab ids
 data/research.js           Thesis, TraceGen, Sequential-EQA, figures, BibTeX
 data/industry.js           CATFISH Vanguard, Bright Machines, RAPID
@@ -19,7 +19,7 @@ data/news.js               Chronological news
 data/credits.js            Education and Scholar line
 images/dat-dao-robot.png   Home portrait
 images/figures/            Public paper and project figures
-images/logos/              Logos, including CATFISH Vanguard SVGs
+images/logos/              Logos, including Bright Machines light lockup and CATFISH Vanguard SVGs
 videos/tracegen.mp4        TraceGen video
 fonts/                     Self-hosted type
 ```
@@ -34,7 +34,7 @@ fonts/                     Self-hosted type
 
 ### Tabs
 
-Primary navigation uses `#home`, `#research`, `#publications`, and `#news`. Research cards on Home can deep-link to `#research-tracegen`, `#research-seqeqa`, `#research-catfish`, `#research-bright-machines`, and `#research-systems`.
+Primary navigation uses `#home`, `#research`, `#publications`, and `#news`. Research cards on Home can deep-link to `#research-tracegen`, `#research-seqeqa`, `#research-rapid`, `#research-systems`, `#research-bright-machines`, and `#research-catfish`. Use `images/logos/brightmachines-light.svg` on light lockup slots and `images/logos/brightmachines-mark.png` on square icon slots.
 
 ### Links (`data/config.js`)
 

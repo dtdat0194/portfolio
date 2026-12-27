@@ -4,9 +4,10 @@ const TABS = ["home", "research", "publications", "news"];
 const RESEARCH_ANCHORS = {
   "research-tracegen": "research",
   "research-seqeqa": "research",
-  "research-catfish": "research",
-  "research-bright-machines": "research",
+  "research-rapid": "research",
   "research-systems": "research",
+  "research-bright-machines": "research",
+  "research-catfish": "research",
 };
 
 function parseHash() {

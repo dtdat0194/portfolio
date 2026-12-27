@@ -30,7 +30,7 @@ data/                   Editable structured records
 fonts/                  Self-hosted Archivo, Source Sans 3, IBM Plex Mono
 images/dat-dao-robot.png
 images/figures/         Public research figures
-images/logos/           Affiliation and project logos
+images/logos/           Affiliation and project logos, including Bright Machines light-theme assets
 videos/tracegen.mp4     TraceGen video
 ```
 
