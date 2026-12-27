@@ -81,7 +81,6 @@
         <div class="hero-stage reveal">
           <figure class="hero-portrait">
             <img src="images/dat-dao-robot.png" width="250" height="250" alt="Dat Dao crouching in front of a robotic arm in a lab.">
-            <figcaption>Dat Dao · lab</figcaption>
           </figure>
         </div>
       </div>
@@ -101,7 +100,7 @@
               <img src="images/logos/umiacs.png" alt="UMIACS" width="120" height="80">
             </li>
             <li>
-              <img class="logo-bm" src="images/logos/brightmachines.png" alt="Bright Machines" width="140" height="36">
+              <img class="logo-bm-lockup" src="images/logos/brightmachines-light.svg" alt="Bright Machines" width="168" height="44">
             </li>
             <li class="logo-text">
               <span class="logo-kicker">DARPA</span>
@@ -140,6 +139,34 @@
                   <p>Sequential-EQA on a Unitree Go2, with spatially grounded memory.</p>
                 </div>
               </a>
+              <a class="highlight-card" href="#research-rapid">
+                <div class="highlight-logo">
+                  <img src="images/logos/rapid.png" alt="" width="160" height="52">
+                </div>
+                <div>
+                  <p class="kicker">RAPID</p>
+                  <h3>AI Engineer Co-op</h3>
+                  <p>AI Engineer Co-op at RAPID.</p>
+                </div>
+              </a>
+              <a class="highlight-card" href="#research-systems">
+                <img src="images/logos/Gaussian.png" alt="" width="2556" height="986" loading="lazy">
+                <div>
+                  <p class="kicker">UMIACS · CUA</p>
+                  <h3>Distributed Systems &amp; Multimodal ML</h3>
+                  <p>Multi-GPU 3D Gaussian Splatting, DISTMM, and wall-clock LLM tool optimization.</p>
+                </div>
+              </a>
+              <a class="highlight-card" href="#research-bright-machines">
+                <div class="highlight-logo">
+                  <img src="images/logos/brightmachines-light.svg" alt="" width="200" height="52">
+                </div>
+                <div>
+                  <p class="kicker">Bright Machines</p>
+                  <h3>Sim-to-Real Manipulation</h3>
+                  <p>Isaac Sim unpacking and an Isaac Lab fan-insertion policy study.</p>
+                </div>
+              </a>
               <a class="highlight-card" href="#research-catfish">
                 <div class="highlight-logo">
                   <img src="images/logos/catfish-vanguard-lockup-navy.svg" alt="" width="220" height="62">
@@ -148,16 +175,6 @@
                   <p class="kicker">CATFISH Vanguard</p>
                   <h3>Industrial Robotics</h3>
                   <p>Automated welding with laser and 3D seam perception.</p>
-                </div>
-              </a>
-              <a class="highlight-card" href="#research-bright-machines">
-                <div class="highlight-logo highlight-logo-dark">
-                  <img src="images/logos/brightmachines.png" alt="" width="180" height="48">
-                </div>
-                <div>
-                  <p class="kicker">Bright Machines</p>
-                  <h3>Sim-to-Real Manipulation</h3>
-                  <p>Isaac Sim unpacking and an Isaac Lab fan-insertion policy study.</p>
                 </div>
               </a>
             </div>
@@ -207,7 +224,7 @@
         <header class="page-head reveal">
           <p class="kicker">Research</p>
           <h2 id="research-title">From world models to robots that act</h2>
-          <p class="page-sub">Five public research areas spanning prediction, memory, industrial robotics, sim-to-real manipulation, and distributed multimodal systems.</p>
+          <p class="page-sub">Six public research areas spanning prediction, memory, RAPID, distributed multimodal systems, sim-to-real manipulation, and industrial robotics.</p>
         </header>
 
         <article id="research-tracegen" class="research-card reveal">
@@ -296,79 +313,25 @@
           </div>
         </article>
 
-        <article id="research-catfish" class="research-card research-card-navy reveal">
+        <article id="research-rapid" class="research-card reveal">
           <header class="research-card-head">
-            <img class="logo-lockup-white" src="images/logos/catfish-vanguard-mark-white.svg" alt="CATFISH Vanguard" width="48" height="48">
+            <img class="logo-rapid" src="images/logos/rapid.png" alt="RAPID" width="120" height="40">
             <div>
-              <p class="kicker">03 · CATFISH Vanguard</p>
-              <h3>Industrial Robotics &amp; Automated Welding</h3>
+              <p class="kicker">03 · RAPID</p>
+              <h3>AI Engineer Co-op</h3>
             </div>
           </header>
-          <div class="research-card-grid">
-            <div>
-              <svg class="story-svg weld-svg" viewBox="0 0 640 280" role="img" aria-label="Public-safe weld-seam wireframe with a laser scan line">
-                <rect width="640" height="280" fill="#131B3E"/>
-                <path d="M80 200 L200 80 L360 80 L520 200" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
-                <path d="M200 80 L200 200 L360 200 L360 80" fill="none" stroke="#C9CDE0" stroke-width="1.8"/>
-                <path d="M200 140 H360" fill="none" stroke="#E58F9B" stroke-width="2.4"/>
-                <path d="M200 148 C240 132, 320 132, 360 148" fill="none" stroke="#BF1F33" stroke-width="3"/>
-                <circle cx="230" cy="140" r="3" fill="#E58F9B"/>
-                <circle cx="280" cy="140" r="3" fill="#E58F9B"/>
-                <circle cx="330" cy="140" r="3" fill="#E58F9B"/>
-              </svg>
-              <p class="caption">Automated robotic welding — laser and 3D seam perception.</p>
-            </div>
-            <div>
-              <p class="kicker">CATFISH Vanguard Inc. · Rio Vista, CA · Full-time starting January 2027</p>
-              <p>Applying embodied AI, multimodal 3D perception, simulation-to-real pipelines, and robot policy training to industrial automation.</p>
-              <p>Near-term focus: automated robotic welding — laser/3D seam perception, seam pose correction, and trajectory tracking.</p>
-              <p>Longer-term focus: smart-shipyard / factory-level robotics integration (CATFISH OS vision).</p>
-              <div class="chip-row">
-                <span class="chip">Laser / 3D seam perception</span>
-                <span class="chip">Seam pose correction</span>
-                <span class="chip">Trajectory tracking</span>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article id="research-bright-machines" class="research-card reveal">
-          <header class="research-card-head">
-            <img class="logo-bm" src="images/logos/brightmachines.png" alt="Bright Machines" width="140" height="36">
-            <div>
-              <p class="kicker">04 · Bright Machines · Summer 2026</p>
-              <h3>Sim-to-Real Manipulation &amp; Perception R&amp;D</h3>
-            </div>
-          </header>
-          <p>Robotics Engineer Intern (Perception R&amp;D), San Francisco, CA. Supervised by Director Emmanuel Gallo.</p>
-          <div class="two-col">
-            <div class="inner-card">
-              <h4>Unpacking simulation and demonstration pipeline</h4>
-              <p class="pipeline">Onshape → URDF/STL → USD → virtual-npi · Isaac Sim 5.1</p>
-              <p>Modeled a deformable ESD bag using PhysX surface deformables. Converted recorded waypoints into cuRobo trajectories, replayed into 100 LeRobot training episodes (3 camera streams, robot state, contact forces).</p>
-              <div class="badge"><span class="badge-value">100</span><span class="badge-label">LeRobot training episodes</span></div>
-            </div>
-            <div class="inner-card">
-              <h4>Precision fan pick-and-place policy study (Isaac Lab)</h4>
-              <p>UR15 + Robotiq Hand-E inserting a 40 mm fan within 2 mm per axis and &lt;5° tilt. Four diagnostic probes isolating closed-loop drift; a joint recovery-noise and pick-correction intervention; sim-to-real geometric alignment; ablations.</p>
-              <div class="badge-row two">
-                <div class="badge"><span class="badge-value">22%</span><span class="badge-label">closed-loop success, raw state</span></div>
-                <div class="badge"><span class="badge-value">65%</span><span class="badge-label">ResNet-18 + UNet + Transformer temporal-state encoder</span></div>
-              </div>
-              <p class="kicker">300 episodes, 600k steps</p>
-            </div>
-          </div>
+          <p>AI Engineer Co-op at RAPID.</p>
         </article>
 
         <article id="research-systems" class="research-card reveal">
           <header class="research-card-head">
             <div class="logo-pair">
-              <img src="images/logos/rapid.png" alt="RAPID" width="88" height="28">
               <img src="images/logos/umiacs.png" alt="UMIACS" width="88" height="58">
               <img src="images/logos/cua.png" alt="Catholic University of America" width="32" height="40">
             </div>
             <div>
-              <p class="kicker">05 · RAPID · UMIACS · CUA</p>
+              <p class="kicker">04 · UMIACS · CUA</p>
               <h3>Distributed Systems &amp; Multimodal ML</h3>
             </div>
           </header>
@@ -400,6 +363,72 @@
                 Optimized LLM tool-calling patterns in RAG pipelines, reducing latency and cost.
               </figcaption>
             </figure>
+          </div>
+        </article>
+
+        <article id="research-bright-machines" class="research-card reveal">
+          <header class="research-card-head">
+            <img class="logo-bm-lockup" src="images/logos/brightmachines-light.svg" alt="Bright Machines" width="168" height="44">
+            <div>
+              <p class="kicker">05 · Bright Machines · Summer 2026</p>
+              <h3>Sim-to-Real Manipulation &amp; Perception R&amp;D</h3>
+            </div>
+          </header>
+          <p>Robotics Engineer Intern (Perception R&amp;D), San Francisco, CA. Supervised by Director Emmanuel Gallo.</p>
+          <p>CAD-to-simulation pipeline in Isaac Sim 5.1, plus a precision 40 mm fan pick-and-place policy study in Isaac Lab. Closed-loop success rose from 22% to 65%.</p>
+          <div class="two-col">
+            <div class="inner-card">
+              <h4>Unpacking simulation and demonstration pipeline</h4>
+              <p class="pipeline">Onshape → URDF/STL → USD → virtual-npi · Isaac Sim 5.1</p>
+              <p>Modeled a deformable ESD bag using PhysX surface deformables. Converted recorded waypoints into cuRobo trajectories, replayed into 100 LeRobot training episodes (3 camera streams, robot state, contact forces).</p>
+              <div class="badge"><span class="badge-value">100</span><span class="badge-label">LeRobot training episodes</span></div>
+            </div>
+            <div class="inner-card">
+              <h4>Precision fan pick-and-place policy study (Isaac Lab)</h4>
+              <p>UR15 + Robotiq Hand-E inserting a 40 mm fan within 2 mm per axis and &lt;5° tilt. Four diagnostic probes isolating closed-loop drift; a joint recovery-noise and pick-correction intervention; sim-to-real geometric alignment; ablations.</p>
+              <div class="badge-row two">
+                <div class="badge"><span class="badge-value">22%</span><span class="badge-label">closed-loop success, raw state</span></div>
+                <div class="badge"><span class="badge-value">65%</span><span class="badge-label">ResNet-18 + UNet + Transformer temporal-state encoder</span></div>
+              </div>
+              <p class="kicker">300 episodes, 600k steps</p>
+            </div>
+          </div>
+          <div class="bm-live-head">
+            <img class="logo-bm-lockup" src="images/logos/brightmachines-light.svg" alt="" width="148" height="40">
+            <p class="kicker">Live assembly cell</p>
+          </div>
+          <div class="live-scene live-scene-light live-scene-compact">
+            <canvas id="bm-assembly" width="800" height="420" role="img" aria-label="Live animation of a Bright Machines pick-and-place cell seating a chip on an AI server motherboard."></canvas>
+          </div>
+          <p class="caption">Live pick-and-place motherboard assembly — inspired by Bright Robotic Cell AI server lines.</p>
+        </article>
+
+        <article id="research-catfish" class="research-card research-card-navy reveal">
+          <header class="research-card-head">
+            <img class="logo-lockup-white" src="images/logos/catfish-vanguard-mark-white.svg" alt="CATFISH Vanguard" width="48" height="48">
+            <div>
+              <p class="kicker">06 · CATFISH Vanguard</p>
+              <h3>Industrial Robotics &amp; Automated Welding</h3>
+            </div>
+          </header>
+          <div class="research-card-grid">
+            <div>
+              <div class="live-scene live-scene-navy">
+                <canvas id="catfish-weld" width="800" height="420" role="img" aria-label="Live animation of a CATFISH Vanguard welding robot scanning and tracking a steel seam."></canvas>
+              </div>
+              <p class="caption">Automated robotic welding — laser and 3D seam perception, then trajectory tracking.</p>
+            </div>
+            <div>
+              <p class="kicker">CATFISH Vanguard Inc. · Rio Vista, CA · Full-time starting January 2027</p>
+              <p>Applying embodied AI, multimodal 3D perception, simulation-to-real pipelines, and robot policy training to industrial automation.</p>
+              <p>Near-term focus: automated robotic welding — laser/3D seam perception, seam pose correction, and trajectory tracking.</p>
+              <p>Longer-term focus: smart-shipyard / factory-level robotics integration (CATFISH OS vision).</p>
+              <div class="chip-row">
+                <span class="chip">Laser / 3D seam perception</span>
+                <span class="chip">Seam pose correction</span>
+                <span class="chip">Trajectory tracking</span>
+              </div>
+            </div>
           </div>
         </article>
       </div>
@@ -523,7 +552,7 @@
           </li>
           <li class="news-item reveal" data-luxo-target="milestone">
             <time datetime="2026-06">Summer 2026</time>
-            <img class="news-logo logo-bm" src="images/logos/brightmachines.png" alt="Bright Machines" width="88" height="28">
+            <img class="news-logo logo-bm-mark" src="images/logos/brightmachines-mark.png" alt="Bright Machines" width="48" height="48">
             <div>
               <h3>Robotics Engineer Internship (Perception R&amp;D) at Bright Machines</h3>
               <p>San Francisco, CA.</p>

@@ -1,0 +1,51 @@
+.live-scene {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 800 / 420;
+  border-radius: var(--radius-frame);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface-1);
+}
+
+.live-scene-navy {
+  border-color: #3D476F;
+  background: var(--navy-deep);
+}
+
+.live-scene canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.research-card-navy .live-scene {
+  box-shadow: inset 0 0 0 1px rgba(201, 205, 224, 0.08);
+}
+
+#research-bright-machines .two-col {
+  margin: var(--space-5) 0 var(--space-4);
+}
+
+.live-scene-compact {
+  width: min(100%, 720px);
+}
+
+.bm-live-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.bm-live-head .kicker { margin: 0; }
+
+.bm-live-head .logo-bm-lockup {
+  height: 36px;
+}
+
+#research-rapid .logo-rapid {
+  background: #111;
+  border-radius: 999px;
+  padding: 4px 8px;
+}

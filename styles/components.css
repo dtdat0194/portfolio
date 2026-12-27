@@ -109,7 +109,7 @@
   .hero-grid {
     grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
     align-items: center;
-    min-height: calc(100svh - var(--header-h) - 120px);
+    min-height: calc(100svh - var(--header-h) - 280px);
   }
 }
 
@@ -238,15 +238,34 @@
   max-width: 220px;
 }
 
+.logo-bar .logo-bm-lockup {
+  max-height: 48px;
+  max-width: 188px;
+}
+
 .logo-bar .logo-umd {
   width: 48px;
   height: 48px;
 }
 
-.logo-bm {
-  background: #111;
-  border-radius: 6px;
-  padding: 4px 8px;
+.logo-bm-lockup {
+  height: 44px;
+  width: auto;
+  max-width: 188px;
+  object-fit: contain;
+}
+
+.logo-bm-mark {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.logo-rapid {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
 }
 
 .logo-text {
@@ -331,8 +350,6 @@
   object-fit: contain;
 }
 
-.highlight-logo-dark { background: #111; }
-
 .highlight-card > div:last-child { padding: 14px 16px 16px; }
 .highlight-card h3 { font-size: 1.15rem; margin-bottom: 6px; }
 .highlight-card p { margin: 0; color: var(--slate-on-light); font-size: 0.95rem; }
@@ -393,6 +410,7 @@
 
 .research-card-head {
   display: flex;
+  flex-wrap: wrap;
   gap: 14px;
   align-items: center;
   margin-bottom: var(--space-5);

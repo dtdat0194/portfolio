@@ -27,7 +27,8 @@ export const industry = [
     role: "Robotics Engineer Intern (Perception R&D)",
     timing: "Summer 2026",
     supervisor: "Supervised by Director Emmanuel Gallo",
-    logo: "images/logos/brightmachines.png",
+    logo: "images/logos/brightmachines-light.svg",
+    mark: "images/logos/brightmachines-mark.png",
     cards: [
       {
         id: "bm-pipeline",
