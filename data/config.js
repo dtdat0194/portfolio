@@ -1,10 +1,10 @@
 /** Site identity, verified public links, and chapter navigation. */
 export const siteConfig = {
-  formalName: "Tan Dat Dao",
+  formalName: "Dat Dao",
   shortName: "Dat Dao",
-  title: "Tan Dat Dao — Physical AI & Robotics",
+  title: "Dat Dao — Physical AI & Robotics",
   description:
-    "Tan Dat Dao builds structured world models for robots — predicting motion in 3D trace-space, remembering what a scene has already shown, and acting in simulation and on real hardware.",
+    "Dat Dao builds structured world models for robots — predicting motion in 3D trace-space, remembering what a scene has already shown, and acting in simulation and on real hardware.",
   email: "dtdat@umd.edu",
   links: {
     github: "https://github.com/dtdat0194",

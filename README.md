@@ -1,4 +1,4 @@
-# Tan Dat Dao — Portfolio
+# Dat Dao — Portfolio
 
 A zero-build static portfolio for GitHub Pages. The page is a short-film color script for Physical AI and robotics: vellum daylight, sunlit studio, twilight field, industrial forge, workshop bench, and quiet credits.
 
