@@ -1,9 +1,9 @@
 import { initLuxoArm } from "./motion/luxo-arm.js";
 import { initMotes } from "./motion/motes.js";
-import { initScrollChoreography } from "./motion/scroll-choreography.js";
-import { initLightbox, initBibtex, initMenu } from "./lightbox.js";
+import { initTabs, initMenu } from "./tabs.js";
+import { initLightbox, initBibtex } from "./lightbox.js";
 
-initScrollChoreography();
+initTabs();
 initMenu();
 initLuxoArm();
 initMotes();

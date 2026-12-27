@@ -38,15 +38,20 @@ export function initMotes() {
   spawn();
   window.addEventListener("resize", () => { resize(); spawn(); }, { passive: true });
 
-  const hero = document.getElementById("opening");
-  const credits = document.getElementById("credits");
+  const hero = document.getElementById("home");
   const io = new IntersectionObserver((entries) => {
-    visible = entries.some((e) => e.isIntersecting);
+    const onHome = document.documentElement.dataset.tab === "home";
+    visible = onHome && entries.some((e) => e.isIntersecting);
     canvas.style.opacity = visible ? "1" : "0";
     if (visible) wake();
   }, { threshold: 0.05 });
   if (hero) io.observe(hero);
-  if (credits) io.observe(credits);
+  window.addEventListener("hashchange", () => {
+    const onHome = document.documentElement.dataset.tab === "home";
+    visible = onHome;
+    canvas.style.opacity = visible ? "1" : "0";
+    if (visible) wake();
+  });
 
   subscribe((dt) => {
     if (!visible || document.hidden || prefersReducedMotion()) return false;

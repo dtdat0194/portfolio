@@ -11,7 +11,8 @@ export const thesis = {
     "Prof. Ruohan Gao",
   ],
   summary:
-    "The thesis studies structured world models across prediction, memory, and action. Act I covers prediction and memory; Act II covers action in industrial robotics.",
+    "The thesis studies structured world models across prediction, memory, and action.",
+  logo: "images/logos/umd.png",
 };
 
 export const publications = [
@@ -82,6 +83,11 @@ export const publications = [
       poster: "images/figures/tracegen-fig1-overview.png",
       caption: "TraceGen — 3D trace-space prediction. CVPR 2026.",
     },
+    thumb: "images/figures/tracegen-fig1-overview.png",
+    venue: "CVPR 2026",
+    citations: "19 citations",
+    summary:
+      "A world model that predicts future motion in 3D trace-space rather than pixel space, so robots can learn from cross-embodiment video.",
   },
   {
     id: "seqeqa",
@@ -155,5 +161,35 @@ export const publications = [
         height: 497,
       },
     ],
+    thumb: "images/figures/seqeqa-fig6-unitree-go2.png",
+    venue: "IROS 2026",
+    citations: "3 citations",
+    badge: "Co-first author, equal contribution",
+    summary:
+      "Sequential evaluation tests whether an embodied agent reuses prior observations instead of resetting memory after every question.",
+  },
+];
+
+export const systemsFigures = [
+  {
+    src: "images/logos/Gaussian.png",
+    alt: "Multi-GPU 3D Gaussian Splatting training pipeline diagram.",
+    caption: "Multi-GPU parallelization for 3D Gaussian Splatting.",
+    width: 2556,
+    height: 986,
+  },
+  {
+    src: "images/logos/DISTMM.png",
+    alt: "DISTMM multimodal samples with video frames, audio waveforms, and spectrograms.",
+    caption: "DISTMM — distributed multimodal contrastive learning.",
+    width: 2823,
+    height: 1355,
+  },
+  {
+    src: "images/logos/WallClock.png",
+    alt: "Planner and worker agents for wall-clock LLM tool usage.",
+    caption: "Wall-clock LLM tool usage optimization.",
+    width: 1600,
+    height: 564,
   },
 ];

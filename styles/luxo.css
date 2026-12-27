@@ -1,8 +1,45 @@
+.hero-stage {
+  display: grid;
+  gap: 16px;
+  align-items: end;
+}
+
+@media (min-width: 720px) {
+  .hero-stage {
+    grid-template-columns: minmax(160px, 220px) minmax(240px, 1fr);
+  }
+}
+
+.hero-portrait {
+  margin: 0;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+  padding: 10px;
+}
+
+.hero-portrait img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #d9dbe3;
+}
+
+.hero-portrait figcaption {
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--slate-on-light);
+  text-align: center;
+}
+
 .luxo-wrap {
   position: relative;
-  width: min(100%, 420px);
+  width: min(100%, 520px);
   margin-inline: auto;
-  aspect-ratio: 1;
+  aspect-ratio: 560 / 600;
   overflow: visible;
 }
 
@@ -15,7 +52,7 @@
 }
 
 #luxo-arm:focus-visible {
-  outline: 2px solid var(--copper);
+  outline: 2px solid var(--crimson);
   outline-offset: 4px;
   border-radius: 12px;
 }
@@ -24,8 +61,8 @@
   text-align: center;
   font-family: var(--font-mono);
   font-size: var(--step--1);
-  color: var(--ink-mute);
-  margin: 8px 0 16px;
+  color: var(--slate-on-light);
+  margin: 4px 0 0;
 }
 
 #luxo-spotlight { pointer-events: none; }
@@ -35,8 +72,23 @@ html[data-motion="reduce"] #luxo-arm {
 }
 
 @media (max-width: 959px) {
-  .hero-copy { order: 2; }
-  .hero-stage { order: 1; }
-  .luxo-wrap { width: min(100%, 200px); }
-  .hero-frame { margin-top: 8px; }
+  .hero-copy { order: 1; }
+  .hero-stage { order: 2; }
+  .hero-stage {
+    grid-template-columns: minmax(120px, 160px) minmax(180px, 1fr);
+    align-items: center;
+  }
+  .luxo-wrap { width: min(100%, 280px); }
+}
+
+@media (max-width: 520px) {
+  .hero-stage {
+    grid-template-columns: 132px minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+  }
+  .hero-portrait { max-width: none; margin-inline: 0; padding: 8px; }
+  .hero-portrait figcaption { font-size: 0.72rem; }
+  .luxo-wrap { width: min(100%, 220px); }
+  .luxo-hint { font-size: 0.72rem; }
 }

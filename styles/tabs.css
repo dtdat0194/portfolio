@@ -1,0 +1,23 @@
+.tab-panel[hidden] {
+  display: none !important;
+}
+
+.tab-panel.is-active {
+  display: block;
+  animation: tab-in 280ms var(--ease-pixar-out);
+}
+
+@keyframes tab-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+.tab-nav a[aria-current="page"],
+.menu-panel a[aria-current="page"] {
+  color: var(--crimson);
+  box-shadow: inset 0 -2px 0 var(--crimson);
+}
+
+html[data-motion="reduce"] .tab-panel.is-active {
+  animation: none;
+}

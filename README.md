@@ -1,14 +1,14 @@
 # Dat Dao — Portfolio
 
-A zero-build static portfolio for GitHub Pages. The page is a short-film color script for Physical AI and robotics, using the CATFISH Vanguard navy and crimson palette across the opening, research, industry, workshop, and credits.
+A zero-build static portfolio for GitHub Pages. The site uses four tabs — Home, Research, Publications, and News — with the CATFISH Vanguard navy and crimson palette.
 
 Live site: [https://dtdat0194.github.io/portfolio/](https://dtdat0194.github.io/portfolio/)
 
 ## What this is
 
 - Native HTML, modular CSS, and ES modules. No bundler and no runtime libraries.
+- Hash-routed tabs (`#home`, `#research`, `#publications`, `#news`) that work on GitHub Pages.
 - Relative asset paths, so the same files work at `/` locally and at `/portfolio/` on GitHub Pages.
-- Structured facts in `data/` for links, publications, industry roles, workshop tools, and credits.
 - Public-safe copy only. CATFISH Vanguard and Bright Machines stay at a high-level walkthrough.
 
 ## Local preview
@@ -22,15 +22,16 @@ Open [http://localhost:8000/](http://localhost:8000/). ES modules need HTTP; ope
 ## Layout
 
 ```
-index.html              Page structure and story copy
+index.html              Page structure, tabs, and copy
 styles.css              Imports the modular stylesheets
-styles/                 Tokens, scenes, components, Luxo-Arm, motion
-js/                     Main entry, lightbox, motion modules
+styles/                 Tokens, tabs, components, robot arm, motion
+js/                     Main entry, tabs, lightbox, arm motion
 data/                   Editable structured records
 fonts/                  Self-hosted Archivo, Source Sans 3, IBM Plex Mono
+images/dat-dao-robot.png
 images/figures/         Public research figures
-images/logos/           Existing logos
-videos/tracegen.mp4     TraceGen hook video
+images/logos/           Affiliation and project logos
+videos/tracegen.mp4     TraceGen video
 ```
 
 ## Editing

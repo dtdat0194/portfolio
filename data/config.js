@@ -1,10 +1,10 @@
-/** Site identity, verified public links, and chapter navigation. */
+/** Site identity, verified public links, and tab navigation. */
 export const siteConfig = {
   formalName: "Dat Dao",
   shortName: "Dat Dao",
   title: "Dat Dao — Physical AI & Robotics",
   description:
-    "Dat Dao builds structured world models for robots.",
+    "Dat Dao builds physical intelligence for robots, from 3D world models to industrial manipulation.",
   email: "dtdat@umd.edu",
   links: {
     github: "https://github.com/dtdat0194",
@@ -16,11 +16,10 @@ export const siteConfig = {
     sequentialEqa: "https://sequential-eqa.github.io/",
     sequentialEqaArxiv: "https://arxiv.org/abs/2607.21571",
   },
-  chapters: [
-    { id: "opening", label: "Opening", act: "opening" },
-    { id: "act-1", label: "Act I", act: "predict" },
-    { id: "act-2", label: "Act II", act: "act" },
-    { id: "act-3", label: "Act III", act: "workshop" },
-    { id: "credits", label: "Credits", act: "credits" },
+  tabs: [
+    { id: "home", label: "Home" },
+    { id: "research", label: "Research" },
+    { id: "publications", label: "Publications" },
+    { id: "news", label: "News" },
   ],
 };

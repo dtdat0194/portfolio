@@ -5,19 +5,21 @@ This site is a zero-build static page. Edit files, refresh the browser, and push
 ## File structure
 
 ```
-index.html                 Visible story, figures, and links
+index.html                 Visible tabs, figures, and links
 styles.css                 Stylesheet entry
-styles/*.css               Color script, type, components, motion
+styles/*.css               Color tokens, tabs, components, robot arm
 js/main.js                 Boots interactions
-js/lightbox.js             Figure lightbox, BibTeX copy, chapter menu
-js/motion/                 Luxo-Arm, motes, scroll color script
-data/config.js             Name, verified links, chapter ids
+js/tabs.js                 Hash-routed Home / Research / Publications / News
+js/lightbox.js             Figure lightbox and BibTeX copy
+js/motion/                 6-DoF arm, motes, springs
+data/config.js             Name, verified links, tab ids
 data/research.js           Thesis, TraceGen, Sequential-EQA, figures, BibTeX
 data/industry.js           CATFISH Vanguard, Bright Machines, RAPID
-data/workshop.js           Technical stack benches
-data/credits.js            Education, Scholar line, closing
+data/news.js               Chronological news
+data/credits.js            Education and Scholar line
+images/dat-dao-robot.png   Home portrait
 images/figures/            Public paper and project figures
-images/logos/              Logos
+images/logos/              Logos, including CATFISH Vanguard SVGs
 videos/tracegen.mp4        TraceGen video
 fonts/                     Self-hosted type
 ```
@@ -29,6 +31,10 @@ fonts/                     Self-hosted type
 3. Keep CATFISH Vanguard styled exactly that way, and keep industry copy surface-level.
 4. Do not add `#` placeholder links. If a URL is unknown, omit the button.
 5. Use only verified metrics, dates, advisors, and venues.
+
+### Tabs
+
+Primary navigation uses `#home`, `#research`, `#publications`, and `#news`. Research cards on Home can deep-link to `#research-tracegen`, `#research-seqeqa`, `#research-catfish`, `#research-bright-machines`, and `#research-systems`.
 
 ### Links (`data/config.js`)
 

@@ -21,5 +21,4 @@ export const credits = {
   ],
   scholar:
     "Google Scholar, as of 26 Dec 2026: 22 total citations, h-index 2, i10-index 1. Topics: Robotics, Machine Learning, AI Agent.",
-  closing: "Structured world models: predict, remember, act.",
 };
