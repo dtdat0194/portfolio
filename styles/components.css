@@ -20,7 +20,7 @@
 
 .wordmark {
   font-family: var(--font-display);
-  font-weight: 560;
+  font-weight: 700;
   font-size: 1.05rem;
   color: inherit;
   text-decoration: none;
@@ -169,19 +169,14 @@
 
 .btn-secondary:hover { color: var(--scene-ink); }
 
-.scene-act .btn {
-  background: var(--weld);
-  color: var(--forge);
-}
-
-.scene-act .btn:hover { color: var(--forge); }
-
+.scene-act .btn,
 .scene-remember .btn {
-  background: var(--lidar);
-  color: var(--dusk);
+  background: var(--crimson);
+  color: var(--white);
 }
 
-.scene-remember .btn:hover { color: var(--dusk); }
+.scene-act .btn:hover,
+.scene-remember .btn:hover { color: var(--white); }
 
 .credential-strip {
   display: flex;
@@ -290,7 +285,7 @@
   width: 100%;
   height: 100%;
   object-fit: contain;
-  background: #f4efe6;
+  background: #F2F4F8;
 }
 
 .media-open {
@@ -601,12 +596,12 @@ html[data-motion="reduce"] .story-svg .draw {
 }
 
 .lightbox::backdrop {
-  background: rgba(42, 33, 24, 0.72);
+  background: rgba(19, 27, 62, 0.72);
 }
 
 .lightbox-panel {
-  background: #2A2118;
-  color: #F6EDE0;
+  background: #131B3E;
+  color: #FFFFFF;
   border-radius: 12px;
   padding: 12px;
   box-shadow: var(--shadow-lift);
@@ -623,9 +618,9 @@ html[data-motion="reduce"] .story-svg .draw {
   min-width: 44px;
   min-height: 44px;
   border-radius: 8px;
-  border: 1px solid #5A4C3E;
-  background: #32281F;
-  color: #F6EDE0;
+  border: 1px solid #3D476F;
+  background: #303A66;
+  color: #FFFFFF;
   cursor: pointer;
 }
 
@@ -633,7 +628,7 @@ html[data-motion="reduce"] .story-svg .draw {
   width: 100%;
   max-height: calc(100svh - 160px);
   object-fit: contain;
-  background: #1C1814;
+  background: #1C2757;
   cursor: zoom-in;
   transform-origin: center center;
 }
@@ -643,7 +638,7 @@ html[data-motion="reduce"] .story-svg .draw {
   transform: scale(1.8);
 }
 
-.lightbox .caption { color: #D2C2AE; }
+.lightbox .caption { color: #C9CDE0; }
 
 .toast-region {
   position: fixed;

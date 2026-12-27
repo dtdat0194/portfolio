@@ -1,52 +1,67 @@
 :root {
-  --vellum: #F6F0E4;
-  --paper: #FFF9F1;
-  --paper-2: #FBF6EC;
-  --ink: #2A2118;
-  --ink-soft: #5A4C3E;
-  --ink-mute: #6E5E4E;
-  --copper: #8C3E16;
-  --copper-deep: #6E2E0E;
-  --amber-decor: #C47A2C;
-  --line: #E2D5C3;
-  --line-strong: #CDBBA3;
+  /* CATFISH Vanguard brand tokens */
+  --navy: #1C2757;
+  --navy-deep: #131B3E;
+  --navy-raised: #303A66;
+  --crimson: #BF1F33;
+  --crimson-soft: #E58F9B;
+  --white: #FFFFFF;
+  --surface-0: #F7F8FA;
+  --surface-1: #F2F4F8;
+  --line: #EAEAEA;
+  --line-strong: #D5D8E2;
+  --slate-on-dark: #C9CDE0;
+  --slate-on-dark-2: #B1B5C9;
+  --slate-on-light: #545D80;
+  --steel: #9BA0B5;
 
-  --sunlit: #F3E4C8;
-  --studio-card: #FFF8EE;
-  --sky-fill: #D5E3EA;
+  /* Scene aliases used by existing component CSS */
+  --vellum: var(--surface-0);
+  --paper: var(--white);
+  --paper-2: var(--surface-1);
+  --ink: var(--navy);
+  --ink-soft: var(--slate-on-light);
+  --ink-mute: var(--slate-on-light);
+  --copper: var(--crimson);
+  --copper-deep: #9A1828;
+  --amber-decor: var(--crimson-soft);
 
-  --dusk: #1C2830;
-  --dusk-raised: #26343E;
-  --dusk-ink: #F3EBDD;
-  --dusk-soft: #C9BBA8;
-  --lidar: #7ED4CB;
-  --lidar-deep: #1F6F6A;
+  --sunlit: var(--surface-1);
+  --studio-card: var(--white);
+  --sky-fill: #E4E8F2;
 
-  --forge: #241C16;
-  --forge-raised: #32281F;
-  --forge-ink: #F6EDE0;
-  --forge-soft: #D2C2AE;
-  --weld: #E8A24A;
-  --weld-deep: #8A4E12;
-  --laser: #5ED0E0;
-  --laser-deep: #0E6A78;
-  --seam-crimson: #C4473A;
+  --dusk: var(--navy);
+  --dusk-raised: var(--navy-raised);
+  --dusk-ink: var(--white);
+  --dusk-soft: var(--slate-on-dark);
+  --lidar: var(--crimson-soft);
+  --lidar-deep: var(--crimson);
 
-  --bench: #E9DCC8;
-  --epilogue: #F4EDE1;
+  --forge: var(--navy-deep);
+  --forge-raised: var(--navy-raised);
+  --forge-ink: var(--white);
+  --forge-soft: var(--slate-on-dark);
+  --weld: var(--crimson-soft);
+  --weld-deep: var(--crimson);
+  --laser: var(--crimson-soft);
+  --laser-deep: var(--crimson);
+  --seam-crimson: var(--crimson);
 
-  --focus-on-light: #8C3E16;
-  --focus-on-dusk: #7ED4CB;
-  --focus-on-forge: #E8A24A;
+  --bench: var(--surface-0);
+  --epilogue: var(--surface-0);
 
-  --shadow-contact: 0 1px 1px rgba(62, 42, 24, 0.08);
-  --shadow-card: 0 1px 1px rgba(62, 42, 24, 0.06), 0 8px 24px rgba(62, 42, 24, 0.10);
-  --shadow-lift: 0 2px 2px rgba(62, 42, 24, 0.06), 0 14px 32px rgba(62, 42, 24, 0.14);
-  --shadow-dusk: 0 10px 28px rgba(8, 16, 22, 0.35);
-  --shadow-forge: 0 10px 28px rgba(28, 16, 8, 0.40);
-  --rim-light: inset 0 1px 0 rgba(255, 249, 241, 0.70);
-  --rim-dusk: inset 0 1px 0 rgba(243, 235, 221, 0.08);
-  --rim-forge: inset 0 1px 0 rgba(232, 162, 74, 0.16);
+  --focus-on-light: var(--crimson);
+  --focus-on-dusk: var(--crimson-soft);
+  --focus-on-forge: var(--crimson-soft);
+
+  --shadow-contact: 0 1px 1px rgba(28, 39, 87, 0.08);
+  --shadow-card: 0 1px 1px rgba(28, 39, 87, 0.06), 0 8px 24px rgba(28, 39, 87, 0.10);
+  --shadow-lift: 0 2px 2px rgba(28, 39, 87, 0.06), 0 14px 32px rgba(28, 39, 87, 0.14);
+  --shadow-dusk: 0 10px 28px rgba(19, 27, 62, 0.35);
+  --shadow-forge: 0 10px 28px rgba(19, 27, 62, 0.40);
+  --rim-light: inset 0 1px 0 rgba(255, 255, 255, 0.80);
+  --rim-dusk: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --rim-forge: inset 0 1px 0 rgba(229, 143, 155, 0.16);
   --radius-card: 12px;
   --radius-badge: 8px;
   --radius-frame: 10px;
@@ -73,15 +88,15 @@
   --container: min(1120px, calc(100% - 2 * var(--gutter)));
   --header-h: 56px;
 
-  --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-display: "Archivo", "Segoe UI", Roboto, sans-serif;
   --font-body: "Source Sans 3", system-ui, "Segoe UI", Roboto, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 
-  --scene-bg: var(--vellum);
-  --scene-surface: var(--paper);
-  --scene-ink: var(--ink);
-  --scene-muted: var(--ink-soft);
-  --scene-accent: var(--copper);
+  --scene-bg: var(--surface-0);
+  --scene-surface: var(--white);
+  --scene-ink: var(--navy);
+  --scene-muted: var(--slate-on-light);
+  --scene-accent: var(--crimson);
   --scene-line: var(--line);
   --scene-focus: var(--focus-on-light);
   --scene-shadow: var(--shadow-card);
@@ -89,7 +104,7 @@
   --act-bg: var(--scene-bg);
   --act-surface: var(--scene-surface);
   --act-accent: var(--scene-accent);
-  --act-glow: rgba(196, 122, 44, 0.16);
+  --act-glow: rgba(191, 31, 51, 0.12);
   --act-light-x: 18%;
   --act-light-y: 8%;
 }

@@ -1,6 +1,6 @@
 # Dat Dao — Portfolio
 
-A zero-build static portfolio for GitHub Pages. The page is a short-film color script for Physical AI and robotics: vellum daylight, sunlit studio, twilight field, industrial forge, workshop bench, and quiet credits.
+A zero-build static portfolio for GitHub Pages. The page is a short-film color script for Physical AI and robotics, using the CATFISH Vanguard navy and crimson palette across the opening, research, industry, workshop, and credits.
 
 Live site: [https://dtdat0194.github.io/portfolio/](https://dtdat0194.github.io/portfolio/)
 
@@ -27,7 +27,7 @@ styles.css              Imports the modular stylesheets
 styles/                 Tokens, scenes, components, Luxo-Arm, motion
 js/                     Main entry, lightbox, motion modules
 data/                   Editable structured records
-fonts/                  Self-hosted Fraunces, Source Sans 3, IBM Plex Mono
+fonts/                  Self-hosted Archivo, Source Sans 3, IBM Plex Mono
 images/figures/         Public research figures
 images/logos/           Existing logos
 videos/tracegen.mp4     TraceGen hook video

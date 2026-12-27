@@ -62,7 +62,7 @@ export function initMotes() {
       const dy = m.y - lightY;
       const inBeam = Math.hypot(dx, dy) < 280;
       ctx.beginPath();
-      ctx.fillStyle = `rgba(196, 122, 44, ${inBeam ? m.a + 0.12 : m.a})`;
+      ctx.fillStyle = `rgba(191, 31, 51, ${inBeam ? m.a + 0.12 : m.a})`;
       ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
       ctx.fill();
     }

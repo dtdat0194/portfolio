@@ -4,7 +4,7 @@ export const siteConfig = {
   shortName: "Dat Dao",
   title: "Dat Dao — Physical AI & Robotics",
   description:
-    "Dat Dao builds structured world models for robots — predicting motion in 3D trace-space, remembering what a scene has already shown, and acting in simulation and on real hardware.",
+    "Dat Dao builds structured world models for robots.",
   email: "dtdat@umd.edu",
   links: {
     github: "https://github.com/dtdat0194",

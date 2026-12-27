@@ -27,8 +27,8 @@ html[data-act="remember"] {
   --scene-surface: var(--dusk-raised);
   --scene-ink: var(--dusk-ink);
   --scene-muted: var(--dusk-soft);
-  --scene-accent: var(--lidar);
-  --scene-line: #3a4c58;
+  --scene-accent: var(--crimson-soft);
+  --scene-line: #3D476F;
   --scene-focus: var(--focus-on-dusk);
 }
 html[data-act="act"] {
@@ -38,8 +38,8 @@ html[data-act="act"] {
   --scene-surface: var(--forge-raised);
   --scene-ink: var(--forge-ink);
   --scene-muted: var(--forge-soft);
-  --scene-accent: var(--weld);
-  --scene-line: #4a3b2e;
+  --scene-accent: var(--crimson-soft);
+  --scene-line: #3D476F;
   --scene-focus: var(--focus-on-forge);
 }
 html[data-act="workshop"] {
@@ -118,17 +118,16 @@ a:hover { color: var(--scene-ink); }
 
 h1, h2, h3, .display {
   font-family: var(--font-display);
-  font-weight: 560;
-  font-variation-settings: "SOFT" 20, "WONK" 0, "opsz" 72;
-  letter-spacing: -0.015em;
+  font-weight: 650;
+  letter-spacing: -0.02em;
   line-height: 1.05;
   margin: 0;
 }
 
 h1 {
   font-size: var(--step-4);
-  font-weight: 620;
-  letter-spacing: -0.02em;
+  font-weight: 700;
+  letter-spacing: -0.03em;
   line-height: 0.98;
 }
 
