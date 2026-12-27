@@ -27,16 +27,22 @@
   gap: var(--space-6);
 }
 
+.news-layout > * {
+  min-width: 0;
+}
+
 .news-arm-stage {
   display: grid;
   justify-items: center;
+  min-width: 0;
+  width: 100%;
 }
 
 .luxo-wrap {
   position: relative;
-  width: min(100%, 420px);
+  width: 100%;
+  max-width: 420px;
   margin-inline: auto;
-  aspect-ratio: 560 / 600;
   overflow: visible;
 }
 
@@ -83,10 +89,10 @@ html[data-motion="reduce"] #luxo-arm {
 @media (max-width: 959px) {
   .hero-stage { justify-content: center; }
   .hero-portrait { width: min(100%, 280px); }
-  .luxo-wrap { width: min(100%, 300px); }
+  .luxo-wrap { max-width: 300px; }
 }
 
 @media (max-width: 520px) {
   .hero-portrait { width: min(100%, 240px); padding: 10px; }
-  .luxo-wrap { width: min(100%, 260px); }
+  .luxo-wrap { max-width: 260px; }
 }
