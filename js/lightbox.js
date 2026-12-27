@@ -1,7 +1,8 @@
-import { publications } from "../data/research.js";
+import { publications, systemsFigures } from "../data/research.js";
 import { prefersReducedMotion } from "./motion/scheduler.js";
 
 const galleries = Object.fromEntries(publications.map((p) => [p.gallery, p.figures]));
+galleries.systems = systemsFigures;
 
 export function initLightbox() {
   const dialog = document.getElementById("story-lightbox");
@@ -138,22 +139,6 @@ export function initBibtex() {
         toast.textContent = `Copied ${pub.id === "tracegen" ? "TraceGen" : "Sequential-EQA"} BibTeX`;
         setTimeout(() => { toast.hidden = true; }, 2400);
       }
-    });
-  });
-}
-
-export function initMenu() {
-  const btn = document.querySelector(".menu-btn");
-  const panel = document.getElementById("chapter-menu");
-  if (!btn || !panel) return;
-  btn.addEventListener("click", () => {
-    const open = panel.classList.toggle("is-open");
-    btn.setAttribute("aria-expanded", String(open));
-  });
-  panel.querySelectorAll("a").forEach((a) => {
-    a.addEventListener("click", () => {
-      panel.classList.remove("is-open");
-      btn.setAttribute("aria-expanded", "false");
     });
   });
 }

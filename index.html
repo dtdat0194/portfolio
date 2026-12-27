@@ -1,199 +1,229 @@
 <!DOCTYPE html>
-<html lang="en" data-act="opening">
+<html lang="en" data-tab="home">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dat Dao — Physical AI &amp; Robotics</title>
-  <meta name="description" content="Dat Dao builds structured world models for robots.">
+  <meta name="description" content="Dat Dao builds physical intelligence for robots, from 3D world models to industrial manipulation.">
   <meta name="theme-color" content="#1C2757">
   <meta property="og:title" content="Dat Dao — Physical AI &amp; Robotics">
-  <meta property="og:description" content="Dat Dao builds structured world models for robots.">
+  <meta property="og:description" content="Dat Dao builds physical intelligence for robots, from 3D world models to industrial manipulation.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#story">Skip to story</a>
+  <a class="skip-link" href="#main">Skip to content</a>
   <canvas id="workshop-motes" class="workshop-motes" aria-hidden="true"></canvas>
 
   <header class="site-header">
     <div class="header-inner">
-      <a class="wordmark" href="#opening">Dat Dao</a>
-      <nav class="chapter-nav" aria-label="Chapters">
-        <a href="#opening">Opening</a>
-        <a href="#act-1">Act I</a>
-        <a href="#act-2">Act II</a>
-        <a href="#act-3">Act III</a>
-        <a href="#credits">Credits</a>
+      <a class="wordmark" href="#home">
+        <img src="images/logos/catfish-vanguard-mark-navy.svg" alt="" width="28" height="28">
+        <span>Dat Dao</span>
+      </a>
+      <nav class="tab-nav" aria-label="Primary">
+        <a href="#home" data-tab-link="home">Home</a>
+        <a href="#research" data-tab-link="research">Research</a>
+        <a href="#publications" data-tab-link="publications">Publications</a>
+        <a href="#news" data-tab-link="news">News</a>
       </nav>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="chapter-menu">Chapters</button>
-      <a class="header-github" href="https://github.com/dtdat0194">GitHub</a>
+      <div class="utility-strip" aria-label="Profile links">
+        <a href="https://github.com/dtdat0194">GitHub</a>
+        <a href="https://drive.google.com/file/d/1mlRWKgCGALcOeiICVmBwmSkq2ExfOURM/view?usp=sharing">CV</a>
+        <a href="https://www.linkedin.com/in/dtdat0194/">LinkedIn</a>
+        <a href="mailto:dtdat@umd.edu">Email</a>
+      </div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="tab-menu">Menu</button>
     </div>
-    <nav id="chapter-menu" class="menu-panel" aria-label="Chapters">
-      <a href="#opening">Opening</a>
-      <a href="#act-1">Act I</a>
-      <a href="#act-2">Act II</a>
-      <a href="#act-3">Act III</a>
-      <a href="#credits">Credits</a>
+    <nav id="tab-menu" class="menu-panel" aria-label="Primary">
+      <a href="#home" data-tab-link="home">Home</a>
+      <a href="#research" data-tab-link="research">Research</a>
+      <a href="#publications" data-tab-link="publications">Publications</a>
+      <a href="#news" data-tab-link="news">News</a>
+      <a href="https://github.com/dtdat0194">GitHub</a>
+      <a href="https://drive.google.com/file/d/1mlRWKgCGALcOeiICVmBwmSkq2ExfOURM/view?usp=sharing">CV</a>
+      <a href="https://www.linkedin.com/in/dtdat0194/">LinkedIn</a>
+      <a href="mailto:dtdat@umd.edu">Email</a>
     </nav>
-    <div class="color-rail" aria-hidden="true">
-      <span class="rail-opening is-active" data-rail="opening"></span>
-      <span class="rail-predict" data-rail="predict"></span>
-      <span class="rail-act" data-rail="act"></span>
-      <span class="rail-workshop" data-rail="workshop"></span>
-      <span class="rail-credits" data-rail="credits"></span>
-    </div>
   </header>
 
-  <main id="story">
-    <section id="opening" class="scene scene-hero scene-grain" data-act="opening" aria-labelledby="hero-name">
+  <main id="main">
+    <section id="home" class="tab-panel scene scene-hero scene-grain is-active" data-tab-panel="home" aria-labelledby="hero-name">
       <div class="hero-grid">
         <div class="hero-copy reveal">
-          <p class="kicker eyebrow">Embodied AI · Physical AI · World Models · Robot Learning</p>
+          <p class="kicker eyebrow">EMBODIED AI · PHYSICAL AI · WORLD MODELS · ROBOT LEARNING</p>
           <h1 id="hero-name">Dat Dao</h1>
           <p class="lead">Building physical intelligence</p>
-          <div class="cta-row">
-            <a class="btn" href="#act-1" data-luxo-target="cta">See the research</a>
-            <a class="btn btn-secondary" href="#act-2" data-luxo-target="cta">Industry &amp; systems</a>
-            <a href="https://github.com/dtdat0194">GitHub</a>
+          <div class="credentials">
+            <p class="cred-line">
+              <span>AI Research Engineer, Robotics @ CATFISH Vanguard</span>
+              <img class="cred-logo cred-logo-mark" src="images/logos/catfish-vanguard-mark-navy.svg" alt="CATFISH Vanguard" width="28" height="28">
+            </p>
+            <p class="cred-line">
+              <span>UMD M.Sc. Computer Science</span>
+              <img class="cred-logo cred-logo-umd" src="images/logos/umd.png" alt="University of Maryland" width="28" height="28">
+            </p>
+            <p class="cred-venues">CVPR 2026 · IROS 2026</p>
           </div>
-          <p class="credential-strip">AI Research Engineer, Robotics @ CATFISH Vanguard · UMD M.Sc. Computer Science · CVPR 2026 · IROS 2026</p>
-          <a class="scroll-cue" href="#act-1"><span>Scroll</span><i aria-hidden="true"></i></a>
+          <div class="cta-row">
+            <a class="btn" href="#research">Explore Research</a>
+            <a class="btn btn-secondary" href="#publications">Publications</a>
+          </div>
+          <p class="hero-links">
+            <a href="https://github.com/dtdat0194">GitHub</a>
+            <a href="https://drive.google.com/file/d/1mlRWKgCGALcOeiICVmBwmSkq2ExfOURM/view?usp=sharing">CV</a>
+            <a href="https://www.linkedin.com/in/dtdat0194/">LinkedIn</a>
+            <a href="mailto:dtdat@umd.edu">Email</a>
+          </p>
         </div>
         <div class="hero-stage reveal">
-          <div class="luxo-wrap">
-            <svg id="luxo-arm" viewBox="0 0 420 420" role="img" tabindex="0" aria-label="Interactive robot arm companion — tap to say hello">
-              <defs>
-                <linearGradient id="spotlight-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#BF1F33" stop-opacity="0.34"/>
-                  <stop offset="100%" stop-color="#E58F9B" stop-opacity="0"/>
-                </linearGradient>
-                <linearGradient id="metal-link" x1="0%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" stop-color="#EAEAEA"/>
-                  <stop offset="55%" stop-color="#9BA0B5"/>
-                  <stop offset="100%" stop-color="#1C2757"/>
-                </linearGradient>
-                <linearGradient id="metal-dark" x1="0%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" stop-color="#303A66"/>
-                  <stop offset="100%" stop-color="#1C2757"/>
-                </linearGradient>
-                <radialGradient id="lens-grad" cx="35%" cy="35%" r="70%">
-                  <stop offset="0%" stop-color="#FFFFFF"/>
-                  <stop offset="45%" stop-color="#E58F9B"/>
-                  <stop offset="100%" stop-color="#BF1F33"/>
-                </radialGradient>
-              </defs>
-              <g id="luxo-shadow" transform="translate(230,368)">
-                <ellipse cx="0" cy="0" rx="54" ry="10" fill="rgba(28,39,87,0.18)"/>
-              </g>
-              <g id="luxo-root" transform="translate(230,362)">
-                <g id="luxo-base">
-                  <ellipse cx="0" cy="8" rx="46" ry="12" fill="#303A66"/>
-                  <rect x="-38" y="-22" width="76" height="30" rx="8" fill="url(#metal-dark)"/>
-                  <rect x="-30" y="-18" width="60" height="8" rx="3" fill="#9BA0B5"/>
-                  <circle cx="22" cy="-8" r="3.2" fill="#BF1F33"/>
-                </g>
-                <g id="luxo-j1" transform="translate(0,-28) rotate(-78)">
-                  <circle cx="0" cy="0" r="13" fill="#1C2757"/>
-                  <circle cx="0" cy="0" r="7" fill="#9BA0B5"/>
-                  <g id="luxo-upper-arm">
-                    <rect x="8" y="-11" width="104" height="22" rx="10" fill="url(#metal-link)"/>
-                    <rect x="18" y="-3" width="84" height="3" rx="1.5" fill="#BF1F33" opacity="0.55"/>
-                  </g>
-                  <g id="luxo-j2" transform="translate(115,0) rotate(68)">
-                    <circle cx="0" cy="0" r="11" fill="#1C2757"/>
-                    <circle cx="0" cy="0" r="6" fill="#EAEAEA"/>
-                    <g id="luxo-forearm">
-                      <rect x="8" y="-9" width="86" height="18" rx="8" fill="url(#metal-link)"/>
-                      <path d="M16 0 H86" stroke="#E58F9B" stroke-width="1.4" opacity="0.7"/>
-                    </g>
-                    <g id="luxo-j3" transform="translate(98,0) rotate(-12)">
-                      <g id="luxo-spotlight" opacity="0.22">
-                        <polygon points="18,-8 168,-62 168,62 18,8" fill="url(#spotlight-grad)"/>
-                      </g>
-                      <g id="luxo-head">
-                        <rect x="-6" y="-22" width="46" height="44" rx="10" fill="#1C2757"/>
-                        <path d="M8 -22 Q22 -40 40 -18" fill="#303A66"/>
-                        <g id="luxo-eye-aperture">
-                          <circle cx="22" cy="0" r="13" fill="#131B3E"/>
-                          <circle cx="22" cy="0" r="9" fill="url(#lens-grad)"/>
-                          <circle cx="19" cy="-3" r="2.4" fill="#FFFFFF" opacity="0.8"/>
-                        </g>
-                        <g id="luxo-scan-reticle" opacity="0">
-                          <circle cx="22" cy="0" r="16" fill="none" stroke="#E58F9B" stroke-width="1.2"/>
-                          <path d="M22 -18 V18 M4 0 H40" stroke="#E58F9B" stroke-width="0.8"/>
-                        </g>
-                      </g>
-                    </g>
-                  </g>
-                </g>
-              </g>
-            </svg>
-            <p class="luxo-hint">Tap the arm</p>
-          </div>
-          <figure class="hero-frame">
-            <button class="media-open" type="button" data-lightbox="tracegen" data-index="0" aria-label="Open TraceGen overview figure">
-              <img src="images/figures/tracegen-fig1-overview.png" width="1496" height="635" alt="TraceForge data engine collage of 123K videos beside the TraceGen world model producing an actionable 3D trace." fetchpriority="high">
-            </button>
-            <figcaption class="caption">TraceGen — 3D trace-space prediction. CVPR 2026.</figcaption>
+          <figure class="hero-portrait">
+            <img src="images/dat-dao-robot.png" width="250" height="250" alt="Dat Dao crouching in front of a robotic arm in a lab.">
+            <figcaption>Dat Dao · lab</figcaption>
           </figure>
         </div>
       </div>
+
+      <div class="container home-below">
+        <section class="affiliations reveal" aria-labelledby="affiliations-title">
+          <h2 id="affiliations-title" class="section-label">Affiliations</h2>
+          <ul class="logo-bar">
+            <li>
+              <img src="images/logos/catfish-vanguard-lockup-navy.svg" alt="CATFISH Vanguard" width="180" height="50">
+            </li>
+            <li>
+              <img class="logo-umd" src="images/logos/umd.png" alt="University of Maryland" width="56" height="56">
+              <span>UMD</span>
+            </li>
+            <li>
+              <img src="images/logos/umiacs.png" alt="UMIACS" width="120" height="80">
+            </li>
+            <li>
+              <img class="logo-bm" src="images/logos/brightmachines.png" alt="Bright Machines" width="140" height="36">
+            </li>
+            <li class="logo-text">
+              <span class="logo-kicker">DARPA</span>
+              <span>TIAMAT</span>
+            </li>
+            <li>
+              <img src="images/logos/rapid.png" alt="RAPID" width="110" height="36">
+            </li>
+            <li>
+              <img src="images/logos/cua.png" alt="Catholic University of America" width="40" height="48">
+              <span>Catholic University of America</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="home-split">
+          <div class="reveal">
+            <div class="section-head">
+              <h2>Selected Research</h2>
+              <a href="#research">View all</a>
+            </div>
+            <div class="highlight-grid">
+              <a class="highlight-card" href="#research-tracegen">
+                <img src="images/figures/tracegen-fig1-overview.png" alt="" width="1496" height="635" loading="lazy">
+                <div>
+                  <p class="kicker">CVPR 2026</p>
+                  <h3>3D Trace-Space World Models</h3>
+                  <p>TraceGen predicts actionable 3D traces from cross-embodiment video.</p>
+                </div>
+              </a>
+              <a class="highlight-card" href="#research-seqeqa">
+                <img src="images/figures/seqeqa-fig6-unitree-go2.png" alt="" width="799" height="755" loading="lazy">
+                <div>
+                  <p class="kicker">IROS 2026 · DARPA TIAMAT</p>
+                  <h3>Embodied 3D Memory</h3>
+                  <p>Sequential-EQA on a Unitree Go2, with spatially grounded memory.</p>
+                </div>
+              </a>
+              <a class="highlight-card" href="#research-catfish">
+                <div class="highlight-logo">
+                  <img src="images/logos/catfish-vanguard-lockup-navy.svg" alt="" width="220" height="62">
+                </div>
+                <div>
+                  <p class="kicker">CATFISH Vanguard</p>
+                  <h3>Industrial Robotics</h3>
+                  <p>Automated welding with laser and 3D seam perception.</p>
+                </div>
+              </a>
+              <a class="highlight-card" href="#research-bright-machines">
+                <div class="highlight-logo highlight-logo-dark">
+                  <img src="images/logos/brightmachines.png" alt="" width="180" height="48">
+                </div>
+                <div>
+                  <p class="kicker">Bright Machines</p>
+                  <h3>Sim-to-Real Manipulation</h3>
+                  <p>Isaac Sim unpacking and an Isaac Lab fan-insertion policy study.</p>
+                </div>
+              </a>
+            </div>
+          </div>
+          <aside class="news-preview reveal" aria-labelledby="latest-news-title">
+            <div class="section-head">
+              <h2 id="latest-news-title">Latest News</h2>
+              <a href="#news">All news</a>
+            </div>
+            <ol class="news-mini">
+              <li>
+                <a href="#news">
+                  <span class="news-when">Jan 2027</span>
+                  <strong>Joining CATFISH Vanguard</strong>
+                  <span>AI Research Engineer, Robotics · Rio Vista, CA</span>
+                </a>
+              </li>
+              <li>
+                <a href="#news">
+                  <span class="news-when">Dec 2026</span>
+                  <strong>M.S. Computer Science, UMD</strong>
+                  <span>Advised by Prof. Furong Huang</span>
+                </a>
+              </li>
+              <li>
+                <a href="#news">
+                  <span class="news-when">2026</span>
+                  <strong>Sequential-EQA at IROS 2026</strong>
+                  <span>Co-first author · Unitree Go2 deployment</span>
+                </a>
+              </li>
+              <li>
+                <a href="#news">
+                  <span class="news-when">Summer 2026</span>
+                  <strong>Bright Machines internship</strong>
+                  <span>Perception R&amp;D · San Francisco, CA</span>
+                </a>
+              </li>
+            </ol>
+          </aside>
+        </section>
+      </div>
     </section>
 
-    <section id="act-1" class="scene scene-predict scene-grain" data-act="predict" aria-labelledby="act-1-title">
+    <section id="research" class="tab-panel scene scene-page" data-tab-panel="research" hidden aria-labelledby="research-title">
       <div class="container">
-        <header class="act-head reveal">
-          <p class="kicker">Act I</p>
-          <h2 id="act-1-title">Predict &amp; Remember</h2>
-          <p class="act-sub">UMD thesis and research</p>
+        <header class="page-head reveal">
+          <p class="kicker">Research</p>
+          <h2 id="research-title">From world models to robots that act</h2>
+          <p class="page-sub">Five public research areas spanning prediction, memory, industrial robotics, sim-to-real manipulation, and distributed multimodal systems.</p>
         </header>
 
-        <article id="thesis" class="thesis-frame reveal">
-          <p class="frame-index">I.0 · Thesis</p>
-          <h3>Structured World Models: Predict, Remember, Act</h3>
-          <p>The thesis studies structured world models across prediction, memory, and action. Act I covers the first two; Act II covers action in industrial settings. Advisor: Prof. Furong Huang.</p>
-          <p class="kicker">Committee · Prof. James Purtilo · Prof. Abhinav Shrivastava · Prof. Ruohan Gao</p>
-          <div class="pillar-row" role="group" aria-label="Thesis pillars">
-            <button type="button" data-pillar="predict" aria-pressed="true">Predict</button>
-            <button type="button" data-pillar="remember" aria-pressed="false">Remember</button>
-            <button type="button" data-pillar="act" aria-pressed="false">Act</button>
-          </div>
-          <svg id="story-thesis" class="story-svg" viewBox="0 0 640 220" role="img" aria-label="Three-beat storyboard of Predict, Remember, and Act">
-            <rect width="640" height="220" fill="#FFFFFF"/>
-            <g data-beat="predict">
-              <circle cx="70" cy="110" r="8" fill="#BF1F33"/>
-              <path class="draw" d="M78 110 C140 40, 200 50, 250 90" fill="none" stroke="#E58F9B" stroke-width="2" stroke-dasharray="6 6"/>
-              <path class="draw" d="M78 110 C150 110, 210 120, 260 110" fill="none" stroke="#1C2757" stroke-width="2.4"/>
-              <path class="draw" d="M78 110 C140 180, 200 170, 250 130" fill="none" stroke="#E58F9B" stroke-width="2" stroke-dasharray="6 6"/>
-              <text x="70" y="200" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#545D80">Predict</text>
-            </g>
-            <g data-beat="remember">
-              <rect x="300" y="48" width="120" height="120" fill="none" stroke="#EAEAEA"/>
-              <circle cx="330" cy="78" r="7" fill="#1C2757"/>
-              <circle cx="390" cy="108" r="7" fill="#1C2757"/>
-              <circle cx="348" cy="142" r="7" fill="#1C2757"/>
-              <circle cx="330" cy="78" r="14" fill="none" stroke="#BF1F33" opacity="0.5"/>
-              <text x="360" y="200" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#545D80">Remember</text>
-            </g>
-            <g data-beat="act">
-              <path class="draw" d="M470 150 C510 150, 530 90, 590 78" fill="none" stroke="#BF1F33" stroke-width="3"/>
-              <rect x="578" y="66" width="18" height="12" rx="2" fill="#1C2757"/>
-              <text x="540" y="200" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#545D80">Act</text>
-            </g>
-          </svg>
-        </article>
-
-        <article id="predict" class="storyboard storyboard-featured reveal">
-          <p class="frame-index">I.1 · Predict</p>
-          <div class="storyboard-grid">
+        <article id="research-tracegen" class="research-card reveal">
+          <header class="research-card-head">
+            <img class="logo-umd" src="images/logos/umd.png" alt="University of Maryland" width="48" height="48">
+            <div>
+              <p class="kicker">01 · CVPR 2026</p>
+              <h3>3D Trace-Space World Models — TraceGen</h3>
+            </div>
+          </header>
+          <div class="research-card-grid">
             <div>
               <div class="media-well">
                 <video controls playsinline preload="metadata" poster="images/figures/tracegen-fig1-overview.png" data-motion-video>
                   <source src="videos/tracegen.mp4" type="video/mp4">
                 </video>
-                <span class="corner-ticks" aria-hidden="true"></span>
               </div>
               <p class="caption">TraceGen — 3D trace-space prediction. CVPR 2026.</p>
               <div class="gallery-strip">
@@ -205,8 +235,6 @@
               </div>
             </div>
             <div>
-              <div class="kicker-row"><span>CVPR 2026</span><span>19 citations</span></div>
-              <h3>TraceGen: World Modeling in 3D Trace-Space Enables Learning from Cross-Embodiment Videos</h3>
               <p>A world model that predicts future motion in 3D trace-space rather than pixel space, so learning can use cross-embodiment video.</p>
               <p class="role-line"><strong>Role</strong> Contributed to the TraceForge data engine — automated event chunking, VLM instruction augmentation, 3D point tracking, depth and camera-pose estimation, and speed retargeting for moving-camera videos. Led DROID dataset preparation: 76,000 in-the-wild manipulation trajectories, contributing about 13,000 videos to TraceForge-123K (123K videos / 1.8M observation–trace–language triplets).</p>
               <div class="badge-row">
@@ -217,35 +245,29 @@
               <div class="actions">
                 <a href="https://tracegen.github.io/">Project page</a>
                 <a href="https://arxiv.org/abs/2511.21690">arXiv</a>
-                <button class="btn btn-secondary" type="button" data-bibtex="tracegen">Copy BibTeX</button>
+                <a href="#publications">Publication</a>
               </div>
-              <details class="notes">
-                <summary>Role and method notes</summary>
-                <div class="notes-body">
-                  <ul>
-                    <li>TraceForge: automated event chunking, VLM instruction augmentation, 3D point tracking, depth and camera-pose estimation, speed retargeting for moving-camera videos.</li>
-                    <li>DROID preparation: 76,000 in-the-wild manipulation trajectories, about 13,000 videos into TraceForge-123K.</li>
-                    <li>TraceForge-123K: 123K videos and 1.8M observation–trace–language triplets.</li>
-                  </ul>
-                </div>
-              </details>
             </div>
           </div>
         </article>
-      </div>
-    </section>
 
-    <section id="remember" class="scene scene-remember scene-grain" data-act="remember" aria-labelledby="remember-title">
-      <div class="container">
-        <article class="storyboard storyboard-featured reveal">
-          <p class="frame-index">I.2 · Remember</p>
-          <div class="storyboard-grid">
+        <article id="research-seqeqa" class="research-card reveal">
+          <header class="research-card-head">
+            <div class="logo-pair">
+              <span class="logo-text compact"><span class="logo-kicker">DARPA</span><span>TIAMAT</span></span>
+              <img class="logo-umd" src="images/logos/umd.png" alt="University of Maryland" width="48" height="48">
+            </div>
+            <div>
+              <p class="kicker">02 · IROS 2026 · DARPA TIAMAT</p>
+              <h3>Embodied 3D Memory &amp; Quadruped Navigation — Sequential-EQA</h3>
+            </div>
+          </header>
+          <div class="research-card-grid">
             <div>
               <div class="media-well is-photo">
                 <button class="media-open" type="button" data-lightbox="seqeqa" data-index="1" aria-label="Open Unitree Go2 field figure">
                   <img src="images/figures/seqeqa-fig6-unitree-go2.png" width="799" height="755" alt="Unitree Go2 indoor lab and outdoor rooftop trials for two sequential questions, with path arrows." loading="lazy">
                 </button>
-                <span class="corner-ticks" aria-hidden="true"></span>
               </div>
               <p class="caption">Unitree Go2 with Intel RealSense D435i and onboard LiDAR L2. Indoor lab and outdoor rooftop.</p>
               <div class="gallery-strip">
@@ -258,58 +280,38 @@
               </div>
             </div>
             <div>
-              <div class="kicker-row"><span>IROS 2026</span><span>Co-first author, equal contribution</span><span>3 citations</span></div>
-              <h3 id="remember-title">Beyond Episodic Evaluation: Memory Architectural Bottlenecks in Sequential Embodied Question Answering</h3>
-              <p class="kicker">arXiv:2607.21571</p>
-              <p>Sequential evaluation asks whether an embodied agent reuses what it has already observed, rather than resetting memory after every question.</p>
-              <p>This work grew out of UMD’s DARPA TIAMAT navigation project, under Prof. Furong Huang for over a year.</p>
-              <p class="role-line"><strong>Role</strong> Adapted and evaluated three of the four methods — ExploreEQA, 3D-Mem, and MemoryEQA — under paired episodic-vs-sequential testing. Engineered physical deployment components: frontier mapping, A* path planning, and real-world experiments on a Unitree Go2 quadruped with an Intel RealSense D435i depth camera and onboard LiDAR L2, across indoor lab, lobby, and outdoor rooftop environments.</p>
+              <p>Sequential evaluation asks whether an embodied agent reuses what it has already observed, rather than resetting memory after every question. This work grew out of UMD’s DARPA TIAMAT navigation project.</p>
+              <p class="role-line"><strong>Role</strong> Adapted and evaluated ExploreEQA, 3D-Mem, and MemoryEQA under paired episodic-vs-sequential testing. Engineered frontier mapping, A* path planning, and real-world experiments on a Unitree Go2 with RealSense D435i and LiDAR L2.</p>
               <div class="badge-row">
                 <div class="badge"><span class="badge-value">+33.3%</span><span class="badge-label">memory advantage, spatially grounded 3D memory (3D-Mem)</span></div>
                 <div class="badge"><span class="badge-value">+53.3%</span><span class="badge-label">step advantage</span></div>
                 <div class="badge"><span class="badge-value">20% → 40%</span><span class="badge-label">real-world success</span></div>
               </div>
-              <aside class="field-note">
-                <span class="mono">Field note</span>
-                Indoor lab, lobby, and outdoor rooftop — Unitree Go2, RealSense D435i, LiDAR L2.
-              </aside>
               <div class="actions">
                 <a href="https://sequential-eqa.github.io/">Project page</a>
                 <a href="https://arxiv.org/abs/2607.21571">arXiv</a>
-                <button class="btn" type="button" data-bibtex="seqeqa">Copy BibTeX</button>
+                <a href="#publications">Publication</a>
               </div>
-              <details class="notes">
-                <summary>Role and method notes</summary>
-                <div class="notes-body">
-                  <p>ExploreEQA, 3D-Mem, and MemoryEQA under paired episodic-vs-sequential testing. Deployment: frontier mapping, A* path planning, Unitree Go2, RealSense D435i, LiDAR L2.</p>
-                </div>
-              </details>
             </div>
           </div>
         </article>
-        <p class="bridge">Prediction and memory are only half the loop. Action is where the model meets the cell, the fan, and the seam.</p>
-      </div>
-    </section>
 
-    <section id="act-2" class="scene scene-act scene-grain" data-act="act" aria-labelledby="act-2-title">
-      <div class="container">
-        <header class="act-head reveal">
-          <p class="kicker">Act II</p>
-          <h2 id="act-2-title">Act in the Physical World</h2>
-          <p class="act-sub">Industry and robotics systems</p>
-        </header>
-        <hr class="laser-rule">
-
-        <article id="catfish" class="storyboard industry-card reveal">
-          <p class="frame-index">II.1 · CATFISH Vanguard</p>
-          <div class="storyboard-grid">
+        <article id="research-catfish" class="research-card research-card-navy reveal">
+          <header class="research-card-head">
+            <img class="logo-lockup-white" src="images/logos/catfish-vanguard-mark-white.svg" alt="CATFISH Vanguard" width="48" height="48">
             <div>
-              <svg class="story-svg" viewBox="0 0 640 280" role="img" aria-label="Public-safe weld-seam wireframe with a laser scan line">
-                <rect width="640" height="280" fill="#303A66"/>
+              <p class="kicker">03 · CATFISH Vanguard</p>
+              <h3>Industrial Robotics &amp; Automated Welding</h3>
+            </div>
+          </header>
+          <div class="research-card-grid">
+            <div>
+              <svg class="story-svg weld-svg" viewBox="0 0 640 280" role="img" aria-label="Public-safe weld-seam wireframe with a laser scan line">
+                <rect width="640" height="280" fill="#131B3E"/>
                 <path d="M80 200 L200 80 L360 80 L520 200" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
                 <path d="M200 80 L200 200 L360 200 L360 80" fill="none" stroke="#C9CDE0" stroke-width="1.8"/>
-                <path class="draw" d="M200 140 H360" fill="none" stroke="#E58F9B" stroke-width="2.4"/>
-                <path class="draw" d="M200 148 C240 132, 320 132, 360 148" fill="none" stroke="#BF1F33" stroke-width="3"/>
+                <path d="M200 140 H360" fill="none" stroke="#E58F9B" stroke-width="2.4"/>
+                <path d="M200 148 C240 132, 320 132, 360 148" fill="none" stroke="#BF1F33" stroke-width="3"/>
                 <circle cx="230" cy="140" r="3" fill="#E58F9B"/>
                 <circle cx="280" cy="140" r="3" fill="#E58F9B"/>
                 <circle cx="330" cy="140" r="3" fill="#E58F9B"/>
@@ -317,9 +319,7 @@
               <p class="caption">Automated robotic welding — laser and 3D seam perception.</p>
             </div>
             <div>
-              <p class="kicker">CATFISH Vanguard Inc. · Rio Vista, CA</p>
-              <h3>AI Research Engineer, Robotics</h3>
-              <p class="kicker">Full-time starting January 2027</p>
+              <p class="kicker">CATFISH Vanguard Inc. · Rio Vista, CA · Full-time starting January 2027</p>
               <p>Applying embodied AI, multimodal 3D perception, simulation-to-real pipelines, and robot policy training to industrial automation.</p>
               <p>Near-term focus: automated robotic welding — laser/3D seam perception, seam pose correction, and trajectory tracking.</p>
               <p>Longer-term focus: smart-shipyard / factory-level robotics integration (CATFISH OS vision).</p>
@@ -332,132 +332,372 @@
           </div>
         </article>
 
-        <article id="bright-machines" class="reveal">
-          <p class="frame-index">II.2 · Bright Machines</p>
-          <p class="kicker">San Francisco, CA · Summer 2026</p>
-          <h3>Robotics Engineer Intern (Perception R&amp;D)</h3>
-          <p>Supervised by Director Emmanuel Gallo. <img class="logo-inline" src="images/logos/brightmachines.png" alt="Bright Machines" width="1659" height="432" loading="lazy"></p>
-
-          <div class="storyboard">
-            <h3>Unpacking simulation and demonstration pipeline</h3>
-            <p class="pipeline">Onshape → URDF/STL → USD → virtual-npi · Isaac Sim 5.1</p>
-            <p>Modeled a deformable ESD bag using PhysX surface deformables. Converted recorded waypoints into cuRobo trajectories, replayed into 100 LeRobot training episodes (3 camera streams, robot state, contact forces).</p>
-            <div class="badge-row two">
+        <article id="research-bright-machines" class="research-card reveal">
+          <header class="research-card-head">
+            <img class="logo-bm" src="images/logos/brightmachines.png" alt="Bright Machines" width="140" height="36">
+            <div>
+              <p class="kicker">04 · Bright Machines · Summer 2026</p>
+              <h3>Sim-to-Real Manipulation &amp; Perception R&amp;D</h3>
+            </div>
+          </header>
+          <p>Robotics Engineer Intern (Perception R&amp;D), San Francisco, CA. Supervised by Director Emmanuel Gallo.</p>
+          <div class="two-col">
+            <div class="inner-card">
+              <h4>Unpacking simulation and demonstration pipeline</h4>
+              <p class="pipeline">Onshape → URDF/STL → USD → virtual-npi · Isaac Sim 5.1</p>
+              <p>Modeled a deformable ESD bag using PhysX surface deformables. Converted recorded waypoints into cuRobo trajectories, replayed into 100 LeRobot training episodes (3 camera streams, robot state, contact forces).</p>
               <div class="badge"><span class="badge-value">100</span><span class="badge-label">LeRobot training episodes</span></div>
             </div>
-          </div>
-
-          <div class="storyboard">
-            <h3>Precision fan pick-and-place policy study (Isaac Lab)</h3>
-            <p>UR15 + Robotiq Hand-E inserting a 40 mm fan within 2 mm per axis and &lt;5° tilt. Four diagnostic probes isolating closed-loop drift; a joint recovery-noise and pick-correction intervention; sim-to-real geometric alignment; ablations.</p>
-            <div class="badge-row two">
-              <div class="badge"><span class="badge-value">22%</span><span class="badge-label">closed-loop success, raw state</span></div>
-              <div class="badge"><span class="badge-value">65%</span><span class="badge-label">ResNet-18 + UNet + Transformer temporal-state encoder</span></div>
-            </div>
-            <p class="kicker">300 episodes, 600k steps</p>
-            <details class="notes">
-              <summary>Role and method notes</summary>
-              <div class="notes-body">
-                <p>Isaac Lab study on a UR15 with a Robotiq Hand-E. Closed-loop success rose from 22% with raw state to 65% with a ResNet-18 + UNet + Transformer temporal-state encoder.</p>
+            <div class="inner-card">
+              <h4>Precision fan pick-and-place policy study (Isaac Lab)</h4>
+              <p>UR15 + Robotiq Hand-E inserting a 40 mm fan within 2 mm per axis and &lt;5° tilt. Four diagnostic probes isolating closed-loop drift; a joint recovery-noise and pick-correction intervention; sim-to-real geometric alignment; ablations.</p>
+              <div class="badge-row two">
+                <div class="badge"><span class="badge-value">22%</span><span class="badge-label">closed-loop success, raw state</span></div>
+                <div class="badge"><span class="badge-value">65%</span><span class="badge-label">ResNet-18 + UNet + Transformer temporal-state encoder</span></div>
               </div>
+              <p class="kicker">300 episodes, 600k steps</p>
+            </div>
+          </div>
+        </article>
+
+        <article id="research-systems" class="research-card reveal">
+          <header class="research-card-head">
+            <div class="logo-pair">
+              <img src="images/logos/rapid.png" alt="RAPID" width="88" height="28">
+              <img src="images/logos/umiacs.png" alt="UMIACS" width="88" height="58">
+              <img src="images/logos/cua.png" alt="Catholic University of America" width="32" height="40">
+            </div>
+            <div>
+              <p class="kicker">05 · RAPID · UMIACS · CUA</p>
+              <h3>Distributed Systems &amp; Multimodal ML</h3>
+            </div>
+          </header>
+          <div class="systems-grid">
+            <figure>
+              <button class="media-open" type="button" data-lightbox="systems" data-index="0" aria-label="Open Gaussian Splatting figure">
+                <img src="images/logos/Gaussian.png" alt="Multi-GPU 3D Gaussian Splatting training pipeline diagram." width="2556" height="986" loading="lazy">
+              </button>
+              <figcaption>
+                <strong>Multi-GPU 3D Gaussian Splatting</strong>
+                Implemented a multi-GPU training pipeline for 3DGS.
+              </figcaption>
+            </figure>
+            <figure>
+              <button class="media-open" type="button" data-lightbox="systems" data-index="1" aria-label="Open DISTMM figure">
+                <img src="images/logos/DISTMM.png" alt="DISTMM multimodal samples with video frames, audio waveforms, and spectrograms." width="2823" height="1355" loading="lazy">
+              </button>
+              <figcaption>
+                <strong>DISTMM</strong>
+                Extended a DISTMM-style framework for multimodal contrastive learning.
+              </figcaption>
+            </figure>
+            <figure>
+              <button class="media-open" type="button" data-lightbox="systems" data-index="2" aria-label="Open Wall-Clock figure">
+                <img src="images/logos/WallClock.png" alt="Planner and worker agents for wall-clock LLM tool usage." width="1600" height="564" loading="lazy">
+              </button>
+              <figcaption>
+                <strong>Wall-Clock LLM Tool Optimization</strong>
+                Optimized LLM tool-calling patterns in RAG pipelines, reducing latency and cost.
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications" class="tab-panel scene scene-page" data-tab-panel="publications" hidden aria-labelledby="publications-title">
+      <div class="container">
+        <header class="page-head reveal">
+          <p class="kicker">Publications</p>
+          <h2 id="publications-title">Papers and thesis</h2>
+          <p class="page-sub">Google Scholar, as of 26 Dec 2026: 22 total citations, h-index 2, i10-index 1.</p>
+        </header>
+
+        <article class="pub-item reveal">
+          <button class="pub-thumb" type="button" data-lightbox="tracegen" data-index="0" aria-label="Open TraceGen overview figure">
+            <img src="images/figures/tracegen-fig1-overview.png" alt="" width="1496" height="635" loading="lazy">
+          </button>
+          <div>
+            <div class="kicker-row">
+              <span class="venue-badge">CVPR 2026</span>
+              <span>19 citations</span>
+            </div>
+            <h3>TraceGen: World Modeling in 3D Trace-Space Enables Learning from Cross-Embodiment Videos</h3>
+            <p>A world model that predicts future motion in 3D trace-space rather than pixel space, so robots can learn from cross-embodiment video.</p>
+            <div class="actions">
+              <a href="https://tracegen.github.io/">Project Page</a>
+              <a href="https://arxiv.org/abs/2511.21690">arXiv</a>
+              <a href="https://tracegen.github.io/">Video</a>
+            </div>
+            <details class="bibtex">
+              <summary>BibTeX</summary>
+              <pre>@inproceedings{lee2026tracegen,
+  title={TraceGen: World Modeling in 3D Trace Space Enables Learning from Cross-Embodiment Videos},
+  author={Lee, Seungjae and Jung, Yoonkyo and Chun, Inkook and Lee, Yao-Chih and Cai, Zikui and Huang, Hongjia and Talreja, Aayush and Dao, Tan Dat and Liang, Yongyuan and Huang, Jia-Bin and Huang, Furong},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  year={2026}
+}</pre>
+              <button class="btn btn-secondary" type="button" data-bibtex="tracegen">Copy BibTeX</button>
             </details>
           </div>
         </article>
 
-        <div class="credit-row reveal">
-          <img class="logo-inline" src="images/logos/rapid.png" alt="RAPID" width="500" height="163" loading="lazy">
+        <article class="pub-item reveal">
+          <button class="pub-thumb" type="button" data-lightbox="seqeqa" data-index="1" aria-label="Open Unitree Go2 field figure">
+            <img src="images/figures/seqeqa-fig6-unitree-go2.png" alt="" width="799" height="755" loading="lazy">
+          </button>
           <div>
-            <p class="kicker">II.3 · RAPID</p>
-            <p>AI Engineer Co-op — RAPID</p>
+            <div class="kicker-row">
+              <span class="venue-badge">IROS 2026</span>
+              <span class="venue-badge venue-badge-soft">Co-first author</span>
+              <span>3 citations</span>
+            </div>
+            <h3>Beyond Episodic Evaluation: Memory Architectural Bottlenecks in Sequential Embodied Question Answering</h3>
+            <p>Sequential evaluation tests whether an embodied agent reuses prior observations instead of resetting memory after every question. arXiv:2607.21571.</p>
+            <div class="actions">
+              <a href="https://sequential-eqa.github.io/">Project Page</a>
+              <a href="https://arxiv.org/abs/2607.21571">arXiv</a>
+            </div>
+            <details class="bibtex">
+              <summary>BibTeX</summary>
+              <pre>@inproceedings{cai2026beyond,
+  title     = {Beyond Episodic Evaluation: Memory Architectural Bottlenecks in Sequential Embodied Question Answering},
+  author    = {Cai, Zikui and Janga, Kaushal and Dao, Tan Dat and Lee, Seungjae and Dass, Shivin and Seo, Mingyo and Yue, Kaiyu and Kang, Mintong and Pillai, Nandhu and Hoover, Monte and Palnitkar, Aadi and Rawal, Ruchit and Zheng, Ruijie and Li, Bo and Zhu, Yuke and Mart{\'i}n-Mart{\'i}n, Roberto and Goldstein, Tom and Huang, Furong},
+  booktitle = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  year      = {2026}
+}</pre>
+              <button class="btn btn-secondary" type="button" data-bibtex="seqeqa">Copy BibTeX</button>
+            </details>
           </div>
-        </div>
+        </article>
+
+        <h3 class="thesis-heading">Theses / Selected Papers</h3>
+        <article class="pub-item reveal">
+          <div class="pub-thumb pub-thumb-logo">
+            <img class="logo-umd" src="images/logos/umd.png" alt="University of Maryland" width="88" height="88">
+          </div>
+          <div>
+            <div class="kicker-row">
+              <span class="venue-badge">M.S. Thesis</span>
+              <span>Fall 2026</span>
+            </div>
+            <h3>Structured World Models: Predict, Remember, Act</h3>
+            <p>University of Maryland, College Park. Advised by Prof. Furong Huang. Committee: Prof. James Purtilo, Prof. Abhinav Shrivastava, Prof. Ruohan Gao.</p>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section id="act-3" class="scene scene-workshop scene-grain" data-act="workshop" aria-labelledby="act-3-title">
+    <section id="news" class="tab-panel scene scene-page" data-tab-panel="news" hidden aria-labelledby="news-title">
       <div class="container">
-        <header class="act-head reveal">
-          <p class="kicker">Act III</p>
-          <h2 id="act-3-title">Workshop</h2>
-          <p class="act-sub">Technical stack and craft</p>
+        <header class="page-head reveal">
+          <p class="kicker">News</p>
+          <h2 id="news-title">Milestones</h2>
+          <p class="page-sub">Verified public updates from research, education, and industry.</p>
         </header>
-
-        <div class="bench reveal">
-          <h3>Simulation &amp; robotics</h3>
-          <div class="bin-grid">
-            <div class="bin"><span class="name">NVIDIA Isaac Sim 5.1</span><span class="used">Bright Machines unpacking pipeline</span></div>
-            <div class="bin"><span class="name">Isaac Lab</span><span class="used">Bright Machines fan study</span></div>
-            <div class="bin"><span class="name">ROS 2 (Humble / Jazzy)</span></div>
-            <div class="bin"><span class="name">MoveIt 2</span></div>
-            <div class="bin"><span class="name">cuRobo</span><span class="used">Bright Machines trajectory replay</span></div>
-            <div class="bin"><span class="name">LeRobot</span><span class="used">Bright Machines 100 training episodes</span></div>
-            <div class="bin"><span class="name">PhysX surface deformables</span><span class="used">Bright Machines ESD bag</span></div>
-            <div class="bin"><span class="name">Onshape / URDF / USD</span><span class="used">Bright Machines CAD-to-sim</span></div>
-            <div class="bin"><span class="name">Unitree Go2</span><span class="used">Sequential-EQA field experiments</span></div>
-            <div class="bin"><span class="name">Universal Robots (UR15)</span><span class="used">Bright Machines fan study</span></div>
-            <div class="bin"><span class="name">Robotiq Hand-E</span><span class="used">Bright Machines fan study</span></div>
-            <div class="bin"><span class="name">Intel RealSense D435i</span><span class="used">Sequential-EQA field experiments</span></div>
-            <div class="bin"><span class="name">LiDAR</span><span class="used">Sequential-EQA onboard LiDAR L2</span></div>
-            <div class="bin"><span class="name">laser-line 3D scanning</span></div>
+        <div class="news-layout">
+        <ol class="news-feed">
+          <li class="news-item reveal" data-luxo-target="milestone">
+            <time datetime="2027-01">Jan 2027</time>
+            <img class="news-logo" src="images/logos/catfish-vanguard-mark-navy.svg" alt="CATFISH Vanguard" width="48" height="48">
+            <div>
+              <h3>Joining CATFISH Vanguard as AI Research Engineer, Robotics</h3>
+              <p>Full-time role in Rio Vista, CA.</p>
+            </div>
+          </li>
+          <li class="news-item reveal" data-luxo-target="milestone">
+            <time datetime="2026-12">Dec 2026</time>
+            <img class="news-logo logo-umd" src="images/logos/umd.png" alt="University of Maryland" width="48" height="48">
+            <div>
+              <h3>Completed M.S. in Computer Science at the University of Maryland, College Park</h3>
+              <p>Thesis advised by Prof. Furong Huang.</p>
+            </div>
+          </li>
+          <li class="news-item reveal" data-luxo-target="milestone">
+            <time datetime="2026">2026</time>
+            <img class="news-logo news-logo-photo" src="images/figures/seqeqa-fig6-unitree-go2.png" alt="Unitree Go2 field trial" width="64" height="48">
+            <div>
+              <h3>Sequential-EQA accepted to IEEE/RSJ IROS 2026</h3>
+              <p>Co-first author, equal contribution. Unitree Go2 real-world deployment.</p>
+            </div>
+          </li>
+          <li class="news-item reveal" data-luxo-target="milestone">
+            <time datetime="2026-06">Summer 2026</time>
+            <img class="news-logo logo-bm" src="images/logos/brightmachines.png" alt="Bright Machines" width="88" height="28">
+            <div>
+              <h3>Robotics Engineer Internship (Perception R&amp;D) at Bright Machines</h3>
+              <p>San Francisco, CA.</p>
+            </div>
+          </li>
+          <li class="news-item reveal" data-luxo-target="milestone">
+            <time datetime="2026">2026</time>
+            <img class="news-logo news-logo-photo" src="images/figures/tracegen-fig1-overview.png" alt="TraceGen overview figure" width="64" height="48">
+            <div>
+              <h3>TraceGen accepted to CVPR 2026</h3>
+              <p>3D trace-space world modeling across embodiments.</p>
+            </div>
+          </li>
+        </ol>
+        <aside class="news-arm-stage reveal" aria-label="Interactive robot arm">
+          <div class="luxo-wrap">
+            <svg id="luxo-arm" viewBox="0 0 560 600" role="img" tabindex="0" aria-label="Interactive 6-DoF robot arm — tap to say hello">
+              <defs>
+                <linearGradient id="navy-cast" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#303A66"/>
+                  <stop offset="55%" stop-color="#1C2757"/>
+                  <stop offset="100%" stop-color="#131B3E"/>
+                </linearGradient>
+                <linearGradient id="steel-cast" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#7A84A3"/>
+                  <stop offset="45%" stop-color="#C9CDE0"/>
+                  <stop offset="100%" stop-color="#7A84A3"/>
+                </linearGradient>
+                <linearGradient id="steel-vert" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#E4E7F2"/>
+                  <stop offset="50%" stop-color="#C9CDE0"/>
+                  <stop offset="100%" stop-color="#7A84A3"/>
+                </linearGradient>
+                <radialGradient id="lens-grad" cx="35%" cy="35%" r="70%">
+                  <stop offset="0%" stop-color="#FFFFFF"/>
+                  <stop offset="42%" stop-color="#E58F9B"/>
+                  <stop offset="100%" stop-color="#BF1F33"/>
+                </radialGradient>
+                <linearGradient id="laser-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#BF1F33" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#E58F9B" stop-opacity="0"/>
+                </linearGradient>
+                <filter id="arm-soft" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1C2757" flood-opacity="0.18"/>
+                </filter>
+              </defs>
+              <g id="luxo-shadow" transform="translate(292,548)">
+                <ellipse cx="0" cy="0" rx="92" ry="14" fill="rgba(28,39,87,0.16)"/>
+              </g>
+              <g id="luxo-root" transform="translate(292,536)" filter="url(#arm-soft)">
+                <g id="luxo-base">
+                  <ellipse cx="0" cy="22" rx="86" ry="16" fill="#303A66"/>
+                  <rect x="-78" y="-6" width="156" height="24" rx="4" fill="#1C2757"/>
+                  <rect x="-70" y="-2" width="140" height="6" rx="2" fill="#7A84A3" opacity="0.55"/>
+                  <g fill="#C9CDE0" stroke="#131B3E" stroke-width="0.6">
+                    <polygon points="-62,-1 -58.4,1.2 -58.4,4.8 -62,6 -65.6,4.8 -65.6,1.2"/>
+                    <polygon points="-40,-1 -36.4,1.2 -36.4,4.8 -40,6 -43.6,4.8 -43.6,1.2"/>
+                    <polygon points="40,-1 43.6,1.2 43.6,4.8 40,6 36.4,4.8 36.4,1.2"/>
+                    <polygon points="62,-1 65.6,1.2 65.6,4.8 62,6 58.4,4.8 58.4,1.2"/>
+                    <polygon points="-54,10 -50.4,12.2 -50.4,15.8 -54,17 -57.6,15.8 -57.6,12.2"/>
+                    <polygon points="54,10 57.6,12.2 57.6,15.8 54,17 50.4,15.8 50.4,12.2"/>
+                  </g>
+                  <rect x="-40" y="-62" width="80" height="58" rx="8" fill="url(#navy-cast)"/>
+                  <rect x="-32" y="-54" width="64" height="8" rx="2" fill="#7A84A3"/>
+                  <rect x="-28" y="-40" width="18" height="22" rx="3" fill="#131B3E"/>
+                  <circle id="luxo-led-a" cx="-19" cy="-29" r="2.6" fill="#BF1F33"/>
+                  <circle cx="8" cy="-29" r="2.4" fill="#E58F9B"/>
+                  <circle cx="18" cy="-29" r="2.4" fill="#7A84A3"/>
+                  <rect x="22" y="-48" width="10" height="28" rx="3" fill="#303A66"/>
+                  <path d="M27 -48 C34 -70, 18 -86, 8 -96" fill="none" stroke="#7A84A3" stroke-width="4" stroke-linecap="round"/>
+                </g>
+                <g id="luxo-j0" transform="translate(0,-68)">
+                  <ellipse cx="0" cy="8" rx="34" ry="12" fill="#303A66"/>
+                  <rect x="-28" y="-26" width="56" height="32" rx="10" fill="url(#navy-cast)"/>
+                  <ellipse cx="0" cy="-26" rx="24" ry="8" fill="#C9CDE0"/>
+                  <ellipse cx="0" cy="-26" rx="14" ry="4.5" fill="#1C2757"/>
+                  <g id="luxo-j1" transform="translate(0,-34) rotate(-72)">
+                    <circle cx="0" cy="0" r="26" fill="#1C2757"/>
+                    <circle cx="0" cy="0" r="18" fill="#303A66"/>
+                    <circle cx="0" cy="0" r="10" fill="url(#steel-vert)"/>
+                    <circle cx="0" cy="0" r="4.5" fill="#1C2757"/>
+                    <g fill="#C9CDE0">
+                      <circle cx="0" cy="-21" r="2.1"/>
+                      <circle cx="15" cy="-15" r="2.1"/>
+                      <circle cx="21" cy="0" r="2.1"/>
+                      <circle cx="15" cy="15" r="2.1"/>
+                      <circle cx="0" cy="21" r="2.1"/>
+                      <circle cx="-15" cy="15" r="2.1"/>
+                      <circle cx="-21" cy="0" r="2.1"/>
+                      <circle cx="-15" cy="-15" r="2.1"/>
+                    </g>
+                    <g id="luxo-upper-arm">
+                      <path d="M18 -18 L132 -16 L146 -10 L146 10 L132 16 L18 18 Z" fill="url(#navy-cast)"/>
+                      <path d="M28 -12 L128 -11 L136 -7 L136 7 L128 11 L28 12 Z" fill="#303A66"/>
+                      <path d="M36 -10 H124 M36 -4 H124 M36 2 H124 M36 8 H124" stroke="#C9CDE0" stroke-width="0.8" opacity="0.45"/>
+                      <rect x="40" y="-8" width="72" height="16" rx="3" fill="#131B3E"/>
+                      <rect x="46" y="-5" width="60" height="4" rx="1.5" fill="#7A84A3"/>
+                      <rect x="46" y="2" width="42" height="3" rx="1.5" fill="#C9CDE0" opacity="0.7"/>
+                      <circle cx="108" cy="3.5" r="2.1" fill="#BF1F33"/>
+                      <path d="M24 -20 H138" stroke="#7A84A3" stroke-width="3.6" stroke-linecap="round"/>
+                      <path d="M24 -20 C60 -30, 100 -30, 138 -18" fill="none" stroke="#C9CDE0" stroke-width="1.6"/>
+                      <circle cx="58" cy="-20" r="2.4" fill="#BF1F33"/>
+                      <circle cx="86" cy="-22" r="1.8" fill="#E58F9B"/>
+                      <g fill="#C9CDE0">
+                        <polygon points="34,14 37.2,15.8 37.2,19.2 34,21 30.8,19.2 30.8,15.8"/>
+                        <polygon points="118,14 121.2,15.8 121.2,19.2 118,21 114.8,19.2 114.8,15.8"/>
+                      </g>
+                    </g>
+                    <g id="luxo-j2" transform="translate(148,0) rotate(58)">
+                      <circle cx="0" cy="0" r="20" fill="#1C2757"/>
+                      <circle cx="0" cy="0" r="12" fill="url(#steel-vert)"/>
+                      <circle cx="0" cy="0" r="5" fill="#BF1F33"/>
+                      <g fill="#C9CDE0">
+                        <circle cx="0" cy="-16" r="1.8"/>
+                        <circle cx="16" cy="0" r="1.8"/>
+                        <circle cx="0" cy="16" r="1.8"/>
+                        <circle cx="-16" cy="0" r="1.8"/>
+                      </g>
+                      <g id="luxo-forearm">
+                        <rect x="16" y="-13" width="108" height="8" rx="3" fill="url(#steel-cast)"/>
+                        <rect x="16" y="5" width="108" height="8" rx="3" fill="url(#steel-cast)"/>
+                        <rect x="28" y="-4" width="84" height="8" rx="2" fill="#1C2757"/>
+                        <path d="M22 -16 C54 -24, 90 -24, 122 -14" fill="none" stroke="#7A84A3" stroke-width="2.4"/>
+                        <circle cx="70" cy="0" r="2.2" fill="#E58F9B"/>
+                      </g>
+                      <g id="luxo-j3" transform="translate(128,0) rotate(-10)">
+                        <g id="luxo-spotlight" opacity="0.28">
+                          <polygon points="46,-6 168,-28 168,28 46,6" fill="url(#laser-beam)"/>
+                        </g>
+                        <g id="luxo-j4">
+                          <circle cx="0" cy="0" r="16" fill="#1C2757"/>
+                          <circle cx="0" cy="0" r="10" fill="#C9CDE0"/>
+                          <ellipse cx="14" cy="0" rx="8" ry="14" fill="none" stroke="#7A84A3" stroke-width="3"/>
+                          <rect x="10" y="-16" width="28" height="32" rx="6" fill="url(#navy-cast)"/>
+                          <rect x="16" y="-10" width="16" height="8" rx="2" fill="#131B3E"/>
+                          <g id="luxo-eye-aperture">
+                            <circle cx="24" cy="-6" r="6.5" fill="#131B3E"/>
+                            <circle cx="24" cy="-6" r="4.2" fill="url(#lens-grad)"/>
+                            <circle cx="22.4" cy="-7.6" r="1.2" fill="#FFFFFF" opacity="0.85"/>
+                          </g>
+                          <g id="luxo-scan-reticle" opacity="0">
+                            <circle cx="24" cy="-6" r="9" fill="none" stroke="#E58F9B" stroke-width="1.1"/>
+                            <path d="M24 -16 V4 M14 -6 H34" stroke="#E58F9B" stroke-width="0.8"/>
+                          </g>
+                          <g id="luxo-gripper-left">
+                            <path d="M36 -12 H58 L62 -8 V-3 H40 Z" fill="url(#steel-vert)"/>
+                            <rect x="56" y="-9" width="8" height="7" rx="1.5" fill="#1C2757"/>
+                          </g>
+                          <g id="luxo-gripper-right">
+                            <path d="M36 12 H58 L62 8 V3 H40 Z" fill="url(#steel-vert)"/>
+                            <rect x="56" y="2" width="8" height="7" rx="1.5" fill="#1C2757"/>
+                          </g>
+                          <circle cx="20" cy="10" r="2.1" fill="#BF1F33"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </svg>
+            <p class="luxo-hint">Move to aim · tap the arm</p>
           </div>
-        </div>
-
-        <div class="bench reveal">
-          <h3>AI &amp; control</h3>
-          <div class="bin-grid">
-            <div class="bin"><span class="name">Vision-Language-Action (VLA) models</span></div>
-            <div class="bin"><span class="name">3D world models</span><span class="used">TraceGen</span></div>
-            <div class="bin"><span class="name">Diffusion Policy (ResNet-18 / UNet / Transformer temporal encoders)</span><span class="used">Bright Machines fan study</span></div>
-            <div class="bin"><span class="name">VLM / multimodal perception</span></div>
-            <div class="bin"><span class="name">frontier mapping and A* planning</span><span class="used">Sequential-EQA deployment</span></div>
-            <div class="bin"><span class="name">classical control (PID, MPC, trajectory optimization)</span></div>
-          </div>
+        </aside>
         </div>
       </div>
-    </section>
-
-    <section id="credits" class="scene scene-credits scene-grain" data-act="credits" aria-labelledby="credits-title">
-      <div class="container credits-block reveal">
-        <p class="kicker">Credits</p>
-        <h2 id="credits-title">Dat Dao</h2>
-
-        <h3>Education</h3>
-        <ul>
-          <li>
-            <img class="logo-inline" src="images/logos/umd.png" alt="" width="1200" height="1200" loading="lazy">
-            M.S. in Computer Science, University of Maryland, College Park, Fall 2026
-          </li>
-          <li>Thesis: <em>Structured World Models: Predict, Remember, Act</em></li>
-          <li>Advisor / Chair: Prof. Furong Huang, Department of Computer Science, UMD</li>
-          <li>Committee: Prof. James Purtilo (also first UMD RA advisor), Prof. Abhinav Shrivastava, Prof. Ruohan Gao</li>
-          <li>Sponsored research: worked for over a year under Prof. Furong Huang on the DARPA TIAMAT robot-navigation project.</li>
-          <li>
-            <img class="logo-inline" src="images/logos/cua.png" alt="" width="204" height="247" loading="lazy">
-            B.S. in Electrical Engineering, Catholic University of America
-          </li>
-        </ul>
-
-        <h3>Publications</h3>
-        <ul>
-          <li>TraceGen, CVPR 2026 — 19 citations — <a href="https://tracegen.github.io/">tracegen.github.io</a></li>
-          <li>Sequential-EQA, IEEE/RSJ IROS 2026, co-first author, equal contribution — 3 citations — <a href="https://sequential-eqa.github.io/">sequential-eqa.github.io</a> — <a href="https://arxiv.org/abs/2607.21571">arXiv:2607.21571</a></li>
-        </ul>
-        <p>Google Scholar, as of 26 Dec 2026: 22 total citations, h-index 2, i10-index 1. Topics: Robotics, Machine Learning, AI Agent.</p>
-
-        <h3>Contact</h3>
-        <ul>
-          <li><a href="https://github.com/dtdat0194">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/dtdat0194/">LinkedIn</a></li>
-          <li><a href="mailto:dtdat@umd.edu">dtdat@umd.edu</a></li>
-          <li><a href="https://drive.google.com/file/d/1mlRWKgCGALcOeiICVmBwmSkq2ExfOURM/view?usp=sharing">CV</a></li>
-        </ul>
-        <p class="bridge">Structured world models: predict, remember, act.</p>
-      </div>
-      <footer class="site-footer">
-        <div class="container">© Dat Dao</div>
-      </footer>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© Dat Dao</span>
+      <span>CATFISH Vanguard · UMD · CVPR 2026 · IROS 2026</span>
+    </div>
+  </footer>
 
   <dialog id="story-lightbox" class="lightbox" aria-label="Figure lightbox">
     <div class="lightbox-panel">
@@ -476,7 +716,11 @@
   </div>
 
   <noscript>
-    <p class="container">This portfolio is readable without JavaScript. Interactive arm motion, the figure lightbox, and BibTeX copy need JavaScript.</p>
+    <style>
+      .tab-panel[hidden] { display: block !important; }
+      .menu-btn, .menu-panel { display: none !important; }
+    </style>
+    <p class="container">This portfolio is readable without JavaScript. Tab switching, interactive arm motion, the figure lightbox, and BibTeX copy need JavaScript.</p>
   </noscript>
 
   <script type="module" src="js/main.js"></script>

@@ -1,0 +1,48 @@
+/** Chronological news. Dates and claims match the 26 Dec 2026 public brief. */
+export const news = [
+  {
+    id: "catfish-2027",
+    when: "Jan 2027",
+    title: "Joining CATFISH Vanguard as AI Research Engineer, Robotics",
+    body: "Full-time role in Rio Vista, CA, applying embodied AI and 3D perception to industrial robotics.",
+    logo: "images/logos/catfish-vanguard-mark-navy.svg",
+    logoAlt: "CATFISH Vanguard",
+    href: "#research-catfish",
+  },
+  {
+    id: "umd-ms-2026",
+    when: "Dec 2026",
+    title: "Completed M.S. in Computer Science at the University of Maryland, College Park",
+    body: "Thesis advised by Prof. Furong Huang: Structured World Models: Predict, Remember, Act.",
+    logo: "images/logos/umd.png",
+    logoAlt: "University of Maryland",
+    href: "#publications",
+  },
+  {
+    id: "seqeqa-iros-2026",
+    when: "2026",
+    title: "Sequential-EQA accepted to IEEE/RSJ IROS 2026",
+    body: "Co-first author, equal contribution. Includes Unitree Go2 real-world deployment.",
+    logo: "images/figures/seqeqa-fig6-unitree-go2.png",
+    logoAlt: "Unitree Go2 field trial",
+    href: "#research-seqeqa",
+  },
+  {
+    id: "bright-machines-2026",
+    when: "Summer 2026",
+    title: "Robotics Engineer Internship (Perception R&D) at Bright Machines",
+    body: "Completed in San Francisco, CA.",
+    logo: "images/logos/brightmachines.png",
+    logoAlt: "Bright Machines",
+    href: "#research-bright-machines",
+  },
+  {
+    id: "tracegen-cvpr-2026",
+    when: "2026",
+    title: "TraceGen accepted to CVPR 2026",
+    body: "3D trace-space world modeling across embodiments.",
+    logo: "images/figures/tracegen-fig1-overview.png",
+    logoAlt: "TraceGen overview figure",
+    href: "#research-tracegen",
+  },
+];
