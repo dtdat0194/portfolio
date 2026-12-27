@@ -465,11 +465,16 @@
 .media-open {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
   padding: 0;
   border: 0;
   background: transparent;
   cursor: zoom-in;
+}
+
+.media-well .media-open,
+.media-well .media-open img {
+  height: 100%;
 }
 
 .kicker-row {
@@ -514,19 +519,26 @@
 
 .badge-row {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 10px;
   margin: var(--space-4) 0;
 }
 
 @media (min-width: 640px) {
-  .badge-row { grid-template-columns: repeat(3, 1fr); }
-  .badge-row.two { grid-template-columns: repeat(2, 1fr); }
+  .badge-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .badge-row.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .research-card-grid .badge-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .badge {
+  min-width: 0;
   min-height: 72px;
-  padding: 12px 14px;
+  padding: 12px 10px;
   border-radius: var(--radius-badge);
   border: 1px solid var(--line);
   background: var(--surface-1);
@@ -534,10 +546,11 @@
 
 .badge-value {
   display: block;
-  font-size: var(--step-2);
+  font-size: clamp(1.15rem, 1rem + 0.45vw, 1.375rem);
   line-height: 1.1;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
   color: var(--crimson);
+  white-space: nowrap;
 }
 
 .badge-label {
@@ -630,24 +643,48 @@
 .inner-card,
 .systems-grid figure {
   margin: 0;
+  min-width: 0;
   border: 1px solid var(--line);
   border-radius: 10px;
   padding: 14px;
   background: var(--surface-0);
 }
 
+.systems-grid figure {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: auto;
+  padding: 14px 14px 20px;
+}
+
+.systems-grid .media-open {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 100%;
+  height: auto;
+  min-height: 148px;
+  padding: 10px;
+  background: var(--white);
+  border-radius: 8px;
+}
+
 .systems-grid img {
   width: 100%;
-  height: 140px;
+  height: auto;
+  max-height: 168px;
   object-fit: contain;
   background: var(--white);
   border-radius: 8px;
 }
 
 .systems-grid figcaption {
-  margin-top: 10px;
+  margin: 0;
   color: var(--slate-on-light);
   font-size: 0.95rem;
+  line-height: 1.45;
 }
 
 .systems-grid strong {
@@ -659,12 +696,17 @@
 .pub-item {
   display: grid;
   gap: 16px;
+  min-width: 0;
   background: var(--white);
   border: 1px solid var(--line);
   border-radius: var(--radius-card);
   padding: var(--space-5);
   margin-bottom: var(--space-5);
   box-shadow: var(--shadow-card);
+}
+
+.pub-item > * {
+  min-width: 0;
 }
 
 @media (min-width: 800px) {
@@ -704,7 +746,11 @@
 
 .pub-item h3 { font-size: 1.25rem; margin-bottom: 8px; }
 
-.bibtex { margin-top: var(--space-4); }
+.bibtex {
+  margin-top: var(--space-4);
+  min-width: 0;
+  max-width: 100%;
+}
 .bibtex summary {
   cursor: pointer;
   min-height: 44px;
@@ -714,7 +760,8 @@
 }
 
 .bibtex pre {
-  overflow: auto;
+  max-width: 100%;
+  overflow-x: auto;
   background: var(--navy-deep);
   color: var(--slate-on-dark);
   padding: 12px;
