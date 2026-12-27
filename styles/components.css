@@ -107,7 +107,7 @@
 
 @media (min-width: 960px) {
   .hero-grid {
-    grid-template-columns: minmax(0, 1.02fr) minmax(380px, 0.98fr);
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
     align-items: center;
     min-height: calc(100svh - var(--header-h) - 120px);
   }

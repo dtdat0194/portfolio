@@ -47,7 +47,7 @@ export function initLuxoArm() {
   const gripL = svg.querySelector("#luxo-gripper-left");
   const gripR = svg.querySelector("#luxo-gripper-right");
   const led = svg.querySelector("#luxo-led-a");
-  const hero = document.getElementById("home");
+  const news = document.getElementById("news");
 
   const s0 = createSpring(PRESETS.luxoHead, REST.t0);
   const s1 = createSpring(PRESETS.luxoJoint, REST.t1);
@@ -164,18 +164,32 @@ export function initLuxoArm() {
     wake();
   }, { passive: true });
 
-  document.querySelectorAll("[data-luxo-target='cta']").forEach((el) => {
+  document.querySelectorAll("[data-luxo-target='milestone']").forEach((el) => {
     el.addEventListener("pointerenter", () => { ctaTarget = el; wake(); });
     el.addEventListener("pointerleave", () => { if (ctaTarget === el) ctaTarget = null; });
-    el.addEventListener("focus", () => { ctaTarget = el; wake(); });
-    el.addEventListener("blur", () => { if (ctaTarget === el) ctaTarget = null; });
+    el.addEventListener("focusin", () => { ctaTarget = el; wake(); });
+    el.addEventListener("focusout", () => { if (ctaTarget === el) ctaTarget = null; });
   });
 
+  function newsIsActive() {
+    return document.documentElement.dataset.tab === "news" && news && !news.hidden;
+  }
+
+  function syncNewsVisibility() {
+    visible = newsIsActive();
+    if (visible) wake();
+  }
+
   const io = new IntersectionObserver((entries) => {
-    visible = entries.some((en) => en.isIntersecting);
+    visible = newsIsActive() && entries.some((en) => en.isIntersecting);
     if (visible) wake();
   }, { threshold: 0.08 });
-  if (hero) io.observe(hero);
+  if (news) io.observe(news);
+
+  window.addEventListener("hashchange", () => {
+    requestAnimationFrame(syncNewsVisibility);
+  });
+  syncNewsVisibility();
 
   window.matchMedia("(prefers-reduced-motion: reduce)").addEventListener("change", (e) => {
     reduced = e.matches;
@@ -188,8 +202,7 @@ export function initLuxoArm() {
   if (reduced) return;
 
   subscribe((dt, now) => {
-    const homeVisible = document.documentElement.dataset.tab === "home";
-    if (!visible || !homeVisible || document.hidden) return false;
+    if (!visible || !newsIsActive() || document.hidden) return false;
     const t = now / 1000;
     const idle = now - pointer.lastMove > 5000;
     const target = idle && !ctaTarget ? { x: 200, y: 240 } : aimFromPointer();

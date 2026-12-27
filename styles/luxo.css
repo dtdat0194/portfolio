@@ -1,43 +1,48 @@
 .hero-stage {
-  display: grid;
-  gap: 16px;
-  align-items: end;
-}
-
-@media (min-width: 720px) {
-  .hero-stage {
-    grid-template-columns: minmax(160px, 220px) minmax(240px, 1fr);
-  }
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
 }
 
 .hero-portrait {
   margin: 0;
+  width: min(100%, 340px);
   background: var(--white);
   border: 1px solid var(--line);
-  border-radius: 16px;
-  box-shadow: var(--shadow-card);
-  padding: 10px;
+  border-radius: 18px;
+  box-shadow: var(--shadow-lift);
+  padding: 12px;
 }
 
 .hero-portrait img {
   width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
-  border-radius: 10px;
+  border-radius: 12px;
   background: #d9dbe3;
 }
 
 .hero-portrait figcaption {
-  margin-top: 8px;
+  margin-top: 10px;
   font-family: var(--font-mono);
   font-size: var(--step--1);
   color: var(--slate-on-light);
   text-align: center;
 }
 
+.news-layout {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.news-arm-stage {
+  display: grid;
+  justify-items: center;
+}
+
 .luxo-wrap {
   position: relative;
-  width: min(100%, 520px);
+  width: min(100%, 420px);
   margin-inline: auto;
   aspect-ratio: 560 / 600;
   overflow: visible;
@@ -71,24 +76,25 @@ html[data-motion="reduce"] #luxo-arm {
   cursor: default;
 }
 
-@media (max-width: 959px) {
-  .hero-copy { order: 1; }
-  .hero-stage { order: 2; }
-  .hero-stage {
-    grid-template-columns: minmax(120px, 160px) minmax(180px, 1fr);
-    align-items: center;
+@media (min-width: 960px) {
+  .news-layout {
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+    align-items: start;
   }
-  .luxo-wrap { width: min(100%, 280px); }
+
+  .news-arm-stage {
+    position: sticky;
+    top: calc(var(--header-h) + 20px);
+  }
+}
+
+@media (max-width: 959px) {
+  .hero-stage { justify-content: center; }
+  .hero-portrait { width: min(100%, 280px); }
+  .luxo-wrap { width: min(100%, 300px); }
 }
 
 @media (max-width: 520px) {
-  .hero-stage {
-    grid-template-columns: 132px minmax(0, 1fr);
-    align-items: center;
-    gap: 10px;
-  }
-  .hero-portrait { max-width: none; margin-inline: 0; padding: 8px; }
-  .hero-portrait figcaption { font-size: 0.72rem; }
-  .luxo-wrap { width: min(100%, 220px); }
-  .luxo-hint { font-size: 0.72rem; }
+  .hero-portrait { width: min(100%, 240px); padding: 10px; }
+  .luxo-wrap { width: min(100%, 260px); }
 }
