@@ -1,0 +1,187 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--vellum);
+  color: var(--ink);
+}
+
+html[data-act="predict"] {
+  background: var(--sunlit);
+  --scene-bg: var(--sunlit);
+  --scene-surface: var(--studio-card);
+  --scene-ink: var(--ink);
+  --scene-muted: var(--ink-soft);
+  --scene-accent: var(--copper);
+  --scene-line: var(--line-strong);
+  --scene-focus: var(--focus-on-light);
+}
+html[data-act="remember"] {
+  background: var(--dusk);
+  color: var(--dusk-ink);
+  --scene-bg: var(--dusk);
+  --scene-surface: var(--dusk-raised);
+  --scene-ink: var(--dusk-ink);
+  --scene-muted: var(--dusk-soft);
+  --scene-accent: var(--lidar);
+  --scene-line: #3a4c58;
+  --scene-focus: var(--focus-on-dusk);
+}
+html[data-act="act"] {
+  background: var(--forge);
+  color: var(--forge-ink);
+  --scene-bg: var(--forge);
+  --scene-surface: var(--forge-raised);
+  --scene-ink: var(--forge-ink);
+  --scene-muted: var(--forge-soft);
+  --scene-accent: var(--weld);
+  --scene-line: #4a3b2e;
+  --scene-focus: var(--focus-on-forge);
+}
+html[data-act="workshop"] {
+  background: var(--bench);
+  --scene-bg: var(--bench);
+  --scene-surface: var(--paper);
+  --scene-ink: var(--ink);
+  --scene-muted: var(--ink-soft);
+  --scene-accent: var(--copper);
+  --scene-line: var(--line-strong);
+  --scene-focus: var(--focus-on-light);
+}
+html[data-act="credits"] {
+  background: var(--epilogue);
+  --scene-bg: var(--epilogue);
+  --scene-surface: var(--paper);
+  --scene-ink: var(--ink);
+  --scene-muted: var(--ink-soft);
+  --scene-accent: var(--copper);
+  --scene-line: var(--line);
+  --scene-focus: var(--focus-on-light);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--step-0);
+  line-height: 1.6;
+  color: var(--scene-ink);
+  background: var(--scene-bg);
+  min-height: 100vh;
+  transition: background-color var(--dur-act-shift) var(--ease-kinematic),
+              color var(--dur-act-shift) var(--ease-kinematic);
+}
+
+img, video, svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--scene-accent);
+  text-underline-offset: 0.18em;
+}
+
+a:hover { color: var(--scene-ink); }
+
+:focus-visible {
+  outline: 2px solid var(--scene-focus);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -48px;
+  z-index: 80;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+.container {
+  width: var(--container);
+  margin-inline: auto;
+}
+
+.measure { max-width: 68ch; }
+.lead { font-size: var(--step-1); line-height: 1.45; max-width: 42rem; }
+
+h1, h2, h3, .display {
+  font-family: var(--font-display);
+  font-weight: 560;
+  font-variation-settings: "SOFT" 20, "WONK" 0, "opsz" 72;
+  letter-spacing: -0.015em;
+  line-height: 1.05;
+  margin: 0;
+}
+
+h1 {
+  font-size: var(--step-4);
+  font-weight: 620;
+  letter-spacing: -0.02em;
+  line-height: 0.98;
+}
+
+h2 { font-size: var(--step-3); }
+h3 { font-size: var(--step-2); line-height: 1.15; letter-spacing: -0.01em; }
+
+.kicker,
+.mono,
+.frame-index,
+.badge-value,
+.pipeline {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.kicker {
+  font-size: var(--step--1);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--scene-muted);
+  margin: 0 0 var(--space-3);
+}
+
+.caption {
+  font-size: var(--step--1);
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  color: var(--scene-muted);
+  margin: var(--space-2) 0 0;
+}
+
+section[id],
+article[id] {
+  scroll-margin-top: 96px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
