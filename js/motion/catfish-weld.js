@@ -34,33 +34,58 @@ function seamY(x) {
 
 function drawShop(ctx) {
   const bg = ctx.createLinearGradient(0, 0, 0, H);
-  bg.addColorStop(0, "#1C2757");
-  bg.addColorStop(1, "#10162F");
+  bg.addColorStop(0, "#F7F8FB");
+  bg.addColorStop(1, "#E6EAF2");
   ctx.fillStyle = bg;
   ctx.fillRect(0, 0, W, H);
 
-  ctx.strokeStyle = "rgba(201, 205, 224, 0.08)";
+  ctx.fillStyle = "#FFFFFF";
+  roundRect(ctx, 18, 14, 764, 392, 14);
+  ctx.fill();
+  ctx.strokeStyle = "#D5D8E2";
+  ctx.lineWidth = 1.4;
+  ctx.stroke();
+
+  ctx.save();
+  ctx.beginPath();
+  roundRect(ctx, 18, 14, 764, 392, 14);
+  ctx.clip();
+
+  ctx.fillStyle = "#F1F3F8";
+  ctx.fillRect(34, 30, 732, 22);
+  ctx.fillStyle = "#BF1F33";
+  ctx.fillRect(34, 30, 8, 22);
+  ctx.fillStyle = "#1C2757";
+  ctx.font = "600 11px 'IBM Plex Mono', monospace";
+  ctx.fillText("CATFISH VANGUARD   ·   AUTOMATED WELD CELL", 52, 45);
+
+  ctx.strokeStyle = "rgba(28, 39, 87, 0.07)";
   ctx.lineWidth = 1;
-  for (let x = 32; x < W; x += 34) {
+  for (let x = 48; x < 760; x += 34) {
     ctx.beginPath();
-    ctx.moveTo(x, 28);
-    ctx.lineTo(x, 392);
+    ctx.moveTo(x, 58);
+    ctx.lineTo(x, 338);
     ctx.stroke();
   }
-  for (let y = 40; y < 392; y += 34) {
+  for (let y = 70; y < 338; y += 34) {
     ctx.beginPath();
-    ctx.moveTo(24, y);
-    ctx.lineTo(776, y);
+    ctx.moveTo(34, y);
+    ctx.lineTo(766, y);
     ctx.stroke();
   }
 
-  ctx.fillStyle = "#C9CDE0";
-  ctx.font = "600 11px 'IBM Plex Mono', monospace";
-  ctx.fillText("CATFISH VANGUARD   ·   AUTOMATED WELD CELL", 28, 26);
+  ctx.fillStyle = "#F7F8FA";
+  ctx.fillRect(34, 338, 732, 52);
+  ctx.restore();
 }
 
 function drawWorkpiece(ctx, beadUntil) {
-  ctx.fillStyle = "#6E7690";
+  ctx.fillStyle = "rgba(28, 39, 87, 0.10)";
+  ctx.beginPath();
+  ctx.ellipse(536, 348, 198, 12, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.fillStyle = "#AEB6C8";
   ctx.beginPath();
   ctx.moveTo(372, 236);
   ctx.lineTo(700, 236);
@@ -68,8 +93,15 @@ function drawWorkpiece(ctx, beadUntil) {
   ctx.lineTo(348, 278);
   ctx.closePath();
   ctx.fill();
+  ctx.strokeStyle = "#7A849C";
+  ctx.lineWidth = 1.2;
+  ctx.stroke();
 
-  ctx.fillStyle = "#C9CDE0";
+  const plate = ctx.createLinearGradient(338, 278, 734, 332);
+  plate.addColorStop(0, "#E4E8F0");
+  plate.addColorStop(0.45, "#C9D0DE");
+  plate.addColorStop(1, "#B4BCCE");
+  ctx.fillStyle = plate;
   ctx.beginPath();
   ctx.moveTo(360, 278);
   ctx.lineTo(712, 278);
@@ -77,9 +109,13 @@ function drawWorkpiece(ctx, beadUntil) {
   ctx.lineTo(338, 332);
   ctx.closePath();
   ctx.fill();
+  ctx.strokeStyle = "#8B93A8";
+  ctx.stroke();
 
-  ctx.fillStyle = "#8B93A8";
+  ctx.fillStyle = "#8E97AC";
   ctx.fillRect(338, 332, 396, 16);
+  ctx.fillStyle = "#D5D8E2";
+  ctx.fillRect(338, 332, 396, 2);
 
   ctx.strokeStyle = "#5C647C";
   ctx.lineWidth = 2.2;
@@ -106,32 +142,34 @@ function drawWorkpiece(ctx, beadUntil) {
 }
 
 function drawProfile(ctx, scanX, welding) {
-  ctx.fillStyle = "rgba(16, 22, 47, 0.78)";
-  roundRect(ctx, 548, 40, 220, 84, 8);
+  ctx.fillStyle = "#FFFFFF";
+  roundRect(ctx, 548, 62, 220, 84, 8);
   ctx.fill();
-  ctx.strokeStyle = "#3D476F";
+  ctx.strokeStyle = "#D5D8E2";
+  ctx.lineWidth = 1.4;
   ctx.stroke();
-  ctx.fillStyle = "#C9CDE0";
+  ctx.fillStyle = "#1C2757";
   ctx.font = "600 9px 'IBM Plex Mono', monospace";
-  ctx.fillText(welding ? "SEAM TRACK" : "LASER PROFILE", 560, 56);
+  ctx.fillText(welding ? "SEAM TRACK" : "LASER PROFILE", 560, 78);
 
-  ctx.strokeStyle = welding ? "#E58F9B" : "#FF5A6A";
+  ctx.strokeStyle = welding ? "#BF1F33" : "#E23A4C";
   ctx.lineWidth = 1.8;
   ctx.beginPath();
   for (let i = 0; i <= 42; i += 1) {
     const x = 560 + i * 4.6;
     const worldX = SEAM.x0 + (i / 42) * (SEAM.x1 - SEAM.x0);
-    const y = 98 - (seamY(worldX) - SEAM.y) * 1.9;
+    const y = 120 - (seamY(worldX) - SEAM.y) * 1.9;
     if (i === 0) ctx.moveTo(x, y);
     else ctx.lineTo(x, y);
   }
   ctx.stroke();
 
   const u = clamp((scanX - SEAM.x0) / (SEAM.x1 - SEAM.x0), 0, 1);
-  ctx.strokeStyle = "#FFFFFF";
+  ctx.strokeStyle = "#1C2757";
+  ctx.lineWidth = 1.4;
   ctx.beginPath();
-  ctx.moveTo(560 + u * 193, 64);
-  ctx.lineTo(560 + u * 193, 114);
+  ctx.moveTo(560 + u * 193, 86);
+  ctx.lineTo(560 + u * 193, 136);
   ctx.stroke();
 }
 
@@ -140,10 +178,10 @@ function joint(ctx, x, y, r) {
   ctx.beginPath();
   ctx.arc(x, y, r, 0, Math.PI * 2);
   ctx.fill();
-  ctx.strokeStyle = "#C9CDE0";
+  ctx.strokeStyle = "#D5D8E2";
   ctx.lineWidth = 2;
   ctx.stroke();
-  ctx.fillStyle = "#C9CDE0";
+  ctx.fillStyle = "#E8ECF4";
   ctx.beginPath();
   ctx.arc(x, y, r * 0.38, 0, Math.PI * 2);
   ctx.fill();
@@ -171,7 +209,7 @@ function drawRobot(ctx, tip, scanning, welding) {
   const pose = armPose(tip);
   const wristAngle = Math.atan2(tip.y - pose.wrist.y, tip.x - pose.wrist.x);
 
-  ctx.fillStyle = "rgba(8, 12, 28, 0.4)";
+  ctx.fillStyle = "rgba(28, 39, 87, 0.16)";
   ctx.beginPath();
   ctx.ellipse(BASE.x, BASE.y + 22, 78, 13, 0, 0, Math.PI * 2);
   ctx.fill();
@@ -183,7 +221,7 @@ function drawRobot(ctx, tip, scanning, welding) {
   ctx.fillStyle = "#1C2757";
   roundRect(ctx, BASE.x - 50, BASE.y - 18, 100, 34, 6);
   ctx.fill();
-  ctx.fillStyle = "#C9CDE0";
+  ctx.fillStyle = "#D5D8E2";
   for (const dx of [-34, -16, 16, 34]) {
     ctx.beginPath();
     ctx.arc(BASE.x + dx, BASE.y, 3, 0, Math.PI * 2);
@@ -193,7 +231,7 @@ function drawRobot(ctx, tip, scanning, welding) {
   ctx.fillStyle = "#1C2757";
   roundRect(ctx, BASE.x - 26, BASE.y - 86, 52, 70, 10);
   ctx.fill();
-  ctx.fillStyle = "#C9CDE0";
+  ctx.fillStyle = "#D5D8E2";
   ctx.fillRect(BASE.x - 16, BASE.y - 74, 32, 5);
   ctx.fillStyle = "#BF1F33";
   ctx.fillRect(BASE.x - 16, BASE.y - 62, 10, 4);
@@ -206,7 +244,7 @@ function drawRobot(ctx, tip, scanning, welding) {
   ctx.lineTo(pose.elbow.x, pose.elbow.y);
   ctx.stroke();
 
-  ctx.strokeStyle = "#C9CDE0";
+  ctx.strokeStyle = "#303A66";
   ctx.lineWidth = 15;
   ctx.beginPath();
   ctx.moveTo(pose.elbow.x, pose.elbow.y);
@@ -229,12 +267,12 @@ function drawRobot(ctx, tip, scanning, welding) {
   ctx.save();
   ctx.translate(pose.wrist.x, pose.wrist.y);
   ctx.rotate(wristAngle);
-  ctx.fillStyle = "#C9CDE0";
+  ctx.fillStyle = "#C5CAD6";
   roundRect(ctx, 8, -7, 22, 14, 3);
   ctx.fill();
   ctx.fillStyle = "#1C2757";
   ctx.fillRect(28, -4, 16, 8);
-  ctx.fillStyle = scanning ? "#FF5A6A" : welding ? "#FFE7A8" : "#9BA0B5";
+  ctx.fillStyle = scanning ? "#E23A4C" : welding ? "#FFB15A" : "#9BA0B5";
   ctx.beginPath();
   ctx.moveTo(44, -3.4);
   ctx.lineTo(44, 3.4);
@@ -252,9 +290,9 @@ function drawSparks(ctx, x, y, t) {
     const dist = 6 + life * (34 + (i % 6) * 7);
     const px = x + Math.cos(ang) * dist;
     const py = y + Math.sin(ang) * dist * 0.65 + life * life * 30;
-    ctx.fillStyle = life < 0.3 ? "#FFF6D8" : life < 0.65 ? "#FFB15A" : "#BF1F33";
-    ctx.globalAlpha = 1 - life;
-    ctx.fillRect(px, py, 2.3, 2.3);
+    ctx.fillStyle = life < 0.3 ? "#FFF4C2" : life < 0.65 ? "#FF9A3C" : "#BF1F33";
+    ctx.globalAlpha = 1 - life * 0.85;
+    ctx.fillRect(px, py, 2.8, 2.8);
   }
   ctx.globalAlpha = 1;
 }
@@ -289,6 +327,10 @@ function sceneState(t) {
 function draw(ctx, t) {
   const s = sceneState(t);
   drawShop(ctx);
+  ctx.save();
+  ctx.beginPath();
+  roundRect(ctx, 18, 14, 764, 392, 14);
+  ctx.clip();
   drawWorkpiece(ctx, s.beadUntil);
   drawProfile(ctx, s.followX, s.welding);
 
@@ -296,7 +338,7 @@ function draw(ctx, t) {
     const y = seamY(s.followX);
     const glow = ctx.createLinearGradient(s.followX, y - 78, s.followX, y + 6);
     glow.addColorStop(0, "rgba(191, 31, 51, 0)");
-    glow.addColorStop(1, "rgba(255, 90, 106, 0.9)");
+    glow.addColorStop(1, "rgba(191, 31, 51, 0.55)");
     ctx.fillStyle = glow;
     ctx.beginPath();
     ctx.moveTo(s.followX - 8, y - 74);
@@ -305,8 +347,14 @@ function draw(ctx, t) {
     ctx.lineTo(s.followX - 34, y + 3);
     ctx.closePath();
     ctx.fill();
+    ctx.strokeStyle = "#BF1F33";
+    ctx.lineWidth = 2.8;
+    ctx.beginPath();
+    ctx.moveTo(s.followX - 36, y);
+    ctx.lineTo(s.followX + 36, y);
+    ctx.stroke();
     ctx.strokeStyle = "#FFD0D6";
-    ctx.lineWidth = 2.6;
+    ctx.lineWidth = 1.2;
     ctx.beginPath();
     ctx.moveTo(s.followX - 36, y);
     ctx.lineTo(s.followX + 36, y);
@@ -316,9 +364,9 @@ function draw(ctx, t) {
   if (s.welding) {
     const y = seamY(s.followX);
     const bloom = ctx.createRadialGradient(s.followX, y, 2, s.followX, y, 38);
-    bloom.addColorStop(0, "rgba(255, 248, 220, 0.98)");
-    bloom.addColorStop(0.22, "rgba(255, 176, 90, 0.75)");
-    bloom.addColorStop(0.55, "rgba(191, 31, 51, 0.35)");
+    bloom.addColorStop(0, "rgba(255, 252, 230, 1)");
+    bloom.addColorStop(0.18, "rgba(255, 196, 92, 0.92)");
+    bloom.addColorStop(0.48, "rgba(191, 31, 51, 0.42)");
     bloom.addColorStop(1, "rgba(191, 31, 51, 0)");
     ctx.fillStyle = bloom;
     ctx.beginPath();
@@ -329,9 +377,10 @@ function draw(ctx, t) {
 
   drawRobot(ctx, s.tip, s.scanning, s.welding);
 
-  ctx.fillStyle = "#C9CDE0";
+  ctx.fillStyle = "#545D80";
   ctx.font = "600 11px 'IBM Plex Mono', monospace";
-  ctx.fillText(s.welding ? "WELD TRACK   ·   ARC ON" : s.scanning ? "LASER SCAN   ·   SEAM MAP" : "CELL READY", 28, 400);
+  ctx.fillText(s.welding ? "WELD TRACK   ·   ARC ON" : s.scanning ? "LASER SCAN   ·   SEAM MAP" : "CELL READY", 48, 368);
+  ctx.restore();
 }
 
 export function initCatfishWeldScene() {
