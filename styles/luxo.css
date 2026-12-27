@@ -1,0 +1,42 @@
+.luxo-wrap {
+  position: relative;
+  width: min(100%, 420px);
+  margin-inline: auto;
+  aspect-ratio: 1;
+  overflow: visible;
+}
+
+#luxo-arm {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+#luxo-arm:focus-visible {
+  outline: 2px solid var(--copper);
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+
+.luxo-hint {
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--ink-mute);
+  margin: 8px 0 16px;
+}
+
+#luxo-spotlight { pointer-events: none; }
+
+html[data-motion="reduce"] #luxo-arm {
+  cursor: default;
+}
+
+@media (max-width: 959px) {
+  .hero-copy { order: 2; }
+  .hero-stage { order: 1; }
+  .luxo-wrap { width: min(100%, 200px); }
+  .hero-frame { margin-top: 8px; }
+}

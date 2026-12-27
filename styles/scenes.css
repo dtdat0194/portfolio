@@ -1,0 +1,173 @@
+.scene {
+  position: relative;
+  background: var(--scene-bg);
+  color: var(--scene-ink);
+  padding-block: var(--space-7);
+}
+
+@media (min-width: 640px) {
+  .scene { padding-block: var(--space-8); }
+}
+
+@media (min-width: 1024px) {
+  .scene { padding-block: var(--space-9); }
+}
+
+.scene-hero {
+  --scene-bg: var(--vellum);
+  --scene-surface: var(--paper);
+  --scene-ink: var(--ink);
+  --scene-muted: var(--ink-soft);
+  --scene-accent: var(--copper);
+  --scene-line: var(--line);
+  --scene-focus: var(--focus-on-light);
+  --scene-shadow: var(--shadow-card);
+  --scene-rim: var(--rim-light);
+  --act-glow: rgba(191, 31, 51, 0.12);
+  background-color: var(--surface-0);
+  background-image:
+    radial-gradient(1200px 600px at 12% -10%, rgba(255, 255, 255, 0.95), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, rgba(28, 39, 87, 0.06), transparent 55%);
+  min-height: calc(100svh - var(--header-h));
+  padding-top: var(--space-7);
+}
+
+.scene-predict {
+  --scene-bg: var(--sunlit);
+  --scene-surface: var(--studio-card);
+  --scene-ink: var(--ink);
+  --scene-muted: var(--ink-soft);
+  --scene-accent: var(--copper);
+  --scene-line: var(--line-strong);
+  --scene-focus: var(--focus-on-light);
+  background-color: var(--surface-1);
+  background-image:
+    radial-gradient(1000px 520px at 8% 0%, rgba(255, 255, 255, 0.9), transparent 58%);
+}
+
+.scene-remember {
+  --scene-bg: var(--dusk);
+  --scene-surface: var(--dusk-raised);
+  --scene-ink: var(--dusk-ink);
+  --scene-muted: var(--dusk-soft);
+  --scene-accent: var(--lidar);
+  --scene-line: #3D476F;
+  --scene-focus: var(--focus-on-dusk);
+  --scene-shadow: var(--shadow-dusk);
+  --scene-rim: var(--rim-dusk);
+  --act-glow: rgba(229, 143, 155, 0.12);
+  background-color: var(--dusk);
+  background-image:
+    radial-gradient(900px 480px at 88% 0%, rgba(229, 143, 155, 0.10), transparent 55%),
+    linear-gradient(180deg, var(--surface-1) 0, var(--dusk) 140px);
+}
+
+.scene-act {
+  --scene-bg: var(--forge);
+  --scene-surface: var(--forge-raised);
+  --scene-ink: var(--forge-ink);
+  --scene-muted: var(--forge-soft);
+  --scene-accent: var(--crimson-soft);
+  --scene-line: #3D476F;
+  --scene-focus: var(--focus-on-forge);
+  --scene-shadow: var(--shadow-forge);
+  --scene-rim: var(--rim-forge);
+  --act-glow: rgba(191, 31, 51, 0.16);
+  background-color: var(--forge);
+  background-image:
+    radial-gradient(800px 420px at 0% 10%, rgba(191, 31, 51, 0.14), transparent 55%),
+    linear-gradient(180deg, var(--navy) 0, var(--forge) 140px);
+}
+
+.scene-workshop {
+  --scene-bg: var(--bench);
+  --scene-surface: var(--paper);
+  --scene-ink: var(--ink);
+  --scene-muted: var(--ink-soft);
+  --scene-accent: var(--copper);
+  --scene-line: var(--line-strong);
+  --scene-focus: var(--focus-on-light);
+  background-color: var(--surface-0);
+  background-image: linear-gradient(180deg, var(--navy-deep) 0, var(--surface-0) 140px);
+}
+
+.scene-credits {
+  --scene-bg: var(--epilogue);
+  --scene-surface: var(--paper);
+  --scene-ink: var(--ink);
+  --scene-muted: var(--ink-soft);
+  --scene-accent: var(--copper);
+  --scene-line: var(--line);
+  --scene-focus: var(--focus-on-light);
+  background-color: var(--surface-0);
+  background-image:
+    radial-gradient(900px 420px at 20% 0%, rgba(255, 255, 255, 0.9), transparent 60%);
+}
+
+.scene-grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='128' height='128' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+  z-index: 0;
+}
+
+.scene > .container,
+.scene > .hero-grid {
+  position: relative;
+  z-index: 1;
+}
+
+.act-head { margin-bottom: var(--space-7); }
+.act-head h2 { margin: 0.2em 0 0.25em; }
+.act-sub { color: var(--scene-muted); margin: 0; }
+
+.bridge {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--step-1);
+  max-width: 38rem;
+  margin: var(--space-8) 0 0;
+}
+
+.laser-rule {
+  position: relative;
+  height: 1px;
+  border: 0;
+  background: var(--scene-line);
+  margin: var(--space-7) 0;
+  overflow: hidden;
+}
+
+.laser-rule::after {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: -120px;
+  width: 120px;
+  height: 3px;
+  background: radial-gradient(circle, var(--laser), transparent 70%);
+  opacity: 0;
+}
+
+.scene-act .laser-rule.is-swept::after,
+.laser-rule.is-swept::after {
+  opacity: 1;
+  animation: laser-sweep 1.4s var(--ease-kinematic) 1;
+}
+
+@keyframes laser-sweep {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(100vw + 120px)); }
+}
+
+@media (max-width: 639px) {
+  .scene-grain::after { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .laser-rule::after { display: none; }
+  body { transition: none; }
+}

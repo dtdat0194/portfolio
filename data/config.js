@@ -1,11 +1,26 @@
-// Site Configuration - Easy to edit!
-const siteConfig = {
-    name: "Dat Dao",
-    socialLinks: [
-        { text: "GitHub", url: "https://github.com/dtdat0194", target: "_blank" },
-        { text: "LinkedIn", url: "https://www.linkedin.com/in/dtdat0194/", target: "_blank" },
-        { text: "CV", url: "https://drive.google.com/file/d/1mlRWKgCGALcOeiICVmBwmSkq2ExfOURM/view?usp=sharing", target: "_blank" },
-        { text: "Email", url: "mailto:dtdat@umd.edu" }
-    ]
+/** Site identity, verified public links, and chapter navigation. */
+export const siteConfig = {
+  formalName: "Dat Dao",
+  shortName: "Dat Dao",
+  title: "Dat Dao — Physical AI & Robotics",
+  description:
+    "Dat Dao builds structured world models for robots.",
+  email: "dtdat@umd.edu",
+  links: {
+    github: "https://github.com/dtdat0194",
+    linkedin: "https://www.linkedin.com/in/dtdat0194/",
+    email: "mailto:dtdat@umd.edu",
+    cv: "https://drive.google.com/file/d/1mlRWKgCGALcOeiICVmBwmSkq2ExfOURM/view?usp=sharing",
+    tracegen: "https://tracegen.github.io/",
+    tracegenPaper: "https://arxiv.org/abs/2511.21690",
+    sequentialEqa: "https://sequential-eqa.github.io/",
+    sequentialEqaArxiv: "https://arxiv.org/abs/2607.21571",
+  },
+  chapters: [
+    { id: "opening", label: "Opening", act: "opening" },
+    { id: "act-1", label: "Act I", act: "predict" },
+    { id: "act-2", label: "Act II", act: "act" },
+    { id: "act-3", label: "Act III", act: "workshop" },
+    { id: "credits", label: "Credits", act: "credits" },
+  ],
 };
-
